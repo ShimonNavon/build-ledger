@@ -2,6 +2,21 @@
  "prod": "f63a689",
  "versions": [
   {
+   "tag": "meeting-recorder-clinics-20261126",
+   "built": "2026-11-26 22:31",
+   "commit": "d8efd26 2026-11-26 a recorder per doctor",
+   "subject": "A doctor signs up on handclinic.co.il and gets his own meeting recorder, name, password and hostname in about fifteen seconds.",
+   "project": "meeting-recorder",
+   "url": "https://start.handclinic.co.il/",
+   "deployed": [
+    "recorder",
+    "brand-studio",
+    "medscribe-saas"
+   ],
+   "name": "meeting-recorder · 2026-11-26 a recorder per doctor",
+   "notes": "New namespace recorder with a provisioner (FastAPI, own service account) at start.handclinic.co.il: POST /signup creates a deployment, 1 GiB volume, env and branding secrets and a ClusterIP service per clinic, and inserts <slug>.handclinic.co.il above the wildcard in the Cloudflare tunnel. Branding comes from the brand studio's composer (POST /internal/recorder-brand: palette and type pair from the slug, logo and stamp PNGs, never a signature). Doctors share the image and the model keys; each has his own sqlite and volume. Demo clinic dr-noa-barak. Delete removes pod, volume, secrets and the hostname. Limits: no email to the doctor, no nightly backup of the new volumes, upgrades are per clinic."
+  },
+  {
    "tag": "outreach360-hotels-20261126",
    "built": "2026-11-26 22:10",
    "commit": "f63a689 2026-11-26 22:06:51 +0200 Hotels: PIL sheet import, apartments tab, facility columns",
