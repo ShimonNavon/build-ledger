@@ -4,7 +4,7 @@
   {
    "tag": "meeting-recorder-demo-20261126",
    "built": "2026-11-26 22:46",
-   "commit": "97699ff 2026-11-26 demo clinic",
+   "commit": "6754a08 2026-11-26 demo clinic",
    "subject": "A doctor can try the recorder before signing up: a demo clinic with fifteen fake patients that resets twice a day.",
    "project": "meeting-recorder",
    "url": "https://demo.handclinic.co.il/",
@@ -13,7 +13,7 @@
     "medscribe-saas"
    ],
    "name": "meeting-recorder · 2026-11-26 the demo clinic",
-   "notes": "demo.handclinic.co.il is an open recorder (no password, demo tag) for a fictional hand surgeon with fifteen invented patients: hand-surgery histories, 16 past visits, summaries, letters, allergies and medications. CronJob recorder/demo-reset at 07:00 and 19:00 Asia/Jerusalem calls POST /api/demo/reset, which runs the seed script in a Job against the demo volume and restarts the pod; the reset takes about seven seconds. Seed data in scripts/demo_patients.py, delivered by the recorder/demo-seed ConfigMap. Hero on handclinic.co.il now offers the demo first, then the sign-up."
+   "notes": "demo.handclinic.co.il is an open recorder (no password, demo tag) for a fictional hand surgeon with fifteen invented patients (every surname ends in (דוגמה), and so does the demo doctor): hand-surgery histories, 16 past visits, summaries, letters, allergies and medications. CronJob recorder/demo-reset at 07:00 and 19:00 Asia/Jerusalem calls POST /api/demo/reset, which runs the seed script in a Job against the demo volume and restarts the pod; the reset takes about seven seconds. Seed data in scripts/demo_patients.py, delivered by the recorder/demo-seed ConfigMap. Hero on handclinic.co.il now offers the demo first, then the sign-up."
   },
   {
    "tag": "meeting-recorder-clinics-20261126",
