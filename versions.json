@@ -2,6 +2,19 @@
  "prod": "f63a689",
  "versions": [
   {
+   "tag": "tami-demo-20261130",
+   "built": "2026-11-30 10:45",
+   "commit": "3131bd7 2026-11-30 Square up the hero mark",
+   "subject": "A first website for the ת.מ.י nonprofit, built from its public record and its Facebook group, ready to show the owner for approval.",
+   "project": "tami",
+   "url": "https://tami.navonsimon.com/",
+   "deployed": [
+    "tami"
+   ],
+   "name": "tami · 2026-11-30 the demo page",
+   "notes": "One Hebrew RTL page, static nginx from a ConfigMap, namespace tami on NodePort 30161 behind the ubuntu01 Cloudflare tunnel. Content is public only: the group (25 members, admin יהודה כהן), the Registrar of Nonprofits record for ח\"פ 580720043 (registered 23.3.2021, Tel Aviv, the registered goals, proper management 2024+2025, 9 volunteers, 6 members), the שיח מוסיקלי ים תיכוני goal with משכנות שאננים under Prof. Edwin Seroussi, and the August 2026 President's Residence reception. The logo, palette and type are proposals — the owner has no brand files — and the page says so. noindex until he approves."
+  },
+  {
    "tag": "meeting-recorder-demo-20261126",
    "built": "2026-11-26 22:46",
    "commit": "6754a08 2026-11-26 demo clinic",
