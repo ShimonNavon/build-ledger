@@ -2,6 +2,19 @@
  "prod": "f63a689",
  "versions": [
   {
+   "tag": "tami-brand-20261130",
+   "built": "2026-11-30 11:15",
+   "commit": "e394f51 2026-11-30 Real logo, brand colours and the group's photos and videos",
+   "subject": "The ת.מ.י demo now wears the association's own logo and colours, and shows its own photos and videos.",
+   "project": "tami",
+   "url": "https://tami.navonsimon.com/",
+   "deployed": [
+    "tami"
+   ],
+   "name": "tami · 2026-11-30 the real brand",
+   "notes": "The logo and the pinwheel mark are cut from the group cover (1575x472) with a transparent background; the palette is sampled from that artwork (teal #0B5C81, green #57BC5A, blue #2564AB, orange #F49332, red #F04936, purple #9C3F98). The page now carries the association's own media: five photos from the President's Residence meeting of 2 August 2026, and poster frames of the Knesset Education Committee video (15:00) and the admin's 1:33 clip — videos stay on Facebook and the cards link to the group. Layout went light: white paper, teal type, Heebo throughout. Page, brand images and photos are three ConfigMaps so none nears the 1 MiB limit."
+  },
+  {
    "tag": "tami-demo-20261130",
    "built": "2026-11-30 10:45",
    "commit": "3131bd7 2026-11-30 Square up the hero mark",
