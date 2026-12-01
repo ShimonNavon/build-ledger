@@ -2129,6 +2129,23 @@
     "del": 0,
     "author": "Simon"
    }
+  },
+  {
+   "tag": "3b7696e",
+   "built": "2026-12-01 18:30",
+   "commit": "3b7696e 2026-12-01 18:30:00 +0200 ENT: only variant spellings are corrected, never a different word",
+   "subject": "The ENT list stops rewriting words that mean something else: the epiglottis is not epiglottitis and a turbinectomy is not a turbinoplasty; only variant spellings of the same word are fixed in the transcript",
+   "deployed": [
+    "prod"
+   ],
+   "name": "🦴 Uncinate",
+   "rolledBack": null,
+   "meta": {
+    "files": 1,
+    "ins": 3,
+    "del": 3,
+    "author": "Simon"
+   }
   }
  ],
  "quips": [
