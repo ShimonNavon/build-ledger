@@ -2146,6 +2146,23 @@
     "del": 3,
     "author": "Simon"
    }
+  },
+  {
+   "tag": "5e4f874",
+   "built": "2026-12-01 19:05",
+   "commit": "5e4f874 2026-12-01 19:05:00 +0200 test: catch up with prod, fix the demo test, and give the site production's OpenRouter summaries",
+   "subject": "The review site moves onto the current app (the doctor-type switch and the clinic backups), its demo test now counts the fifteen demo patients it seeds, its OpenAI-only summary setup is replaced with production's OpenRouter claude-sonnet-4.5 (the old OpenAI key had been dead since November, so every summary there failed), and the provisioner on this branch writes MR_SPECIALTY_PROFILE",
+   "deployed": [
+    "test"
+   ],
+   "name": "🦴 Trapezoid",
+   "rolledBack": null,
+   "meta": {
+    "files": 130,
+    "ins": 8214,
+    "del": 2140,
+    "author": "Simon"
+   }
   }
  ],
  "quips": [
