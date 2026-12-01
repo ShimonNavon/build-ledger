@@ -2094,6 +2094,41 @@
    "name": "HandClinic Studio · 2026-11-26 lead email",
    "notes": "app/notify.py sends one short Hebrew email (name, clinic, phone, source, time, panel link) from jaffemd@handclinic.co.il to LEAD_NOTIFY_TO; SMS-style call button in it. SMTP_* comes from the same MR_SMTP_* credentials the visit letters use: deploy.sh reads meeting-recorder-whatsapp-env once into /tmp/bs-smtp.env and writes it into app-env. Missing config never breaks the form: it logs one lead_mail_failed event. Verified with a real lead row (id 12, deleted after) -> lead_mailed, no bounce back at jaffemd@.",
    "rolledBack": null
+  },
+  {
+   "tag": "0119871",
+   "built": "2026-12-01 18:10",
+   "commit": "0119871 2026-12-01 18:10:00 +0200 Prod: the doctor-type switch, per-clinic type at birth, and clinic backups",
+   "subject": "A doctor type is a switch, not a fork: MR_SPECIALTY_PROFILE picks hand (default), ent (א.א.ג) or generic, and that entry owns the recognizer keyterms, the mishearings and transcript fixes, the summary prompt's words and worked examples, the schema examples and the diagnosis chips. The hand clinic's prompt and first fifty keyterms are pinned by tests and came back byte-identical. An unknown name runs generic and /api/health reports unknown:<value> so the deep check alerts. The provisioner writes the type for every new clinic and refuses a name it does not know; new clinics summarise through OpenRouter (claude-sonnet-4.5) like production. The nightly job now backs up every per-doctor recorder (sqlite backup API inside the pod, quick-checked, offsite).",
+   "deployed": [
+    "prod",
+    "integration"
+   ],
+   "name": "🦴 Hamate",
+   "rolledBack": null,
+   "meta": {
+    "files": 16,
+    "ins": 703,
+    "del": 93,
+    "author": "Simon"
+   }
+  },
+  {
+   "tag": "786de17",
+   "built": "2026-12-01 18:25",
+   "commit": "786de17 2026-12-01 18:25:00 +0200 Watch Limor's recorder too",
+   "subject": "Limor's own recorder goes on the five-minute health watch",
+   "deployed": [
+    "prod"
+   ],
+   "name": "🦴 Hamulus",
+   "rolledBack": null,
+   "meta": {
+    "files": 1,
+    "ins": 2,
+    "del": 0,
+    "author": "Simon"
+   }
   }
  ],
  "quips": [
