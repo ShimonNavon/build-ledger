@@ -2,6 +2,26 @@
  "prod": "f63a689",
  "versions": [
   {
+    "tag": "e44acaf",
+    "built": "2026-12-06 13:05",
+    "commit": "e44acaf 2026-12-06 13:05:00 +0200 The stop dock sits above the visit's action bar",
+    "subject": "The doctor can stop a visit from the bottom of the page as well as the top, download the visit document to his laptop, keep a selection alive while the page polls, and the clinic has his own logo on the site, the letters and the tab",
+    "project": "meeting-recorder",
+    "url": "https://dr-jaffe.handclinic.co.il/",
+    "deployed": [
+      "standby"
+    ],
+    "name": "🦴 Thenar",
+    "notes": "Asked for in his WhatsApp of 1 Dec 19:04-21:22: the recording level and the stop were only in the card at the top of the visit, he wanted them at both ends while he works down in the summary. Visit page now carries a fixed dock above the action bar (stop, clock, live level meter, patient name) that mirrors the top control through one guarded stop call; the app-wide recording bar keeps its bottom position. Print/share menu gains Download PDF, served by /visits/{id}/pdf?download=1 as an attachment (the inline document is unchanged). Copy/cut/move: a polled summary write and the auto-growing textarea no longer touch a field that holds a selection, so a selected range survives the 1 s refresh. Logo: the JPEG he sent becomes deploy/branding/dr-jaffe/logo.png (white ground for print/letter/email), logo-cream.png and logo-mark.png plus a 192 px icon; data/branding/logo.png on the volume drives /branding/logo, login, print header (inlined as a data URI), emails and the favicon. Verified on a throwaway copy of the database on port 8091: dock appears with a running clock, stops the recording, selection survives 1.5 s of polling, Ctrl+C/Ctrl+V works, attachment header correct, no overlap at 1440/1200/900/720/420 px. Standby on ubuntu02 rebuilt from this commit; the cluster registry is still down with ubuntu04.",
+    "rolledBack": null,
+    "meta": {
+      "files": 7,
+      "ins": 168,
+      "del": 15,
+      "author": "Simon"
+    }
+  },
+  {
     "tag": "3b7696e-standby",
     "built": "2026-12-06 12:10",
     "commit": "3b7696e (production build, unchanged)",
