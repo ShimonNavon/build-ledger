@@ -2,6 +2,26 @@
  "prod": "f63a689",
  "versions": [
   {
+    "tag": "3b7696e-standby",
+    "built": "2026-12-06 12:10",
+    "commit": "3b7696e (production build, unchanged)",
+    "subject": "The clinic keeps working while ubuntu04 is dead: the same production build and the 03:00 database backup run in docker on ubuntu02, and dr-jaffe.handclinic.co.il points there until the broken node is repaired",
+    "project": "meeting-recorder",
+    "url": "https://dr-jaffe.handclinic.co.il/",
+    "deployed": [
+      "standby"
+    ],
+    "name": "🦴 Sesamoid",
+    "notes": "ubuntu04 stopped answering on 5 Dec 21:20 after a systemd upgrade on 4 Dec left it in a root-mount / journald failure loop; kubelet answers on 10250 but is unhealthy, so meeting-recorder-prod's app and db (local-path volumes pinned to that node) are Pending and every Cloudflare host behind them returned 502. Standby on ubuntu02: ~/mr-standby/docker-compose (postgres:18 + meeting-recorder:3b7696e built from the prod checkout), app on 10.0.0.16:8090, database restored from meeting-recorder-backups/db/meeting_recorder-20261206-030001.sql.gz (27 visits, last 3 Dec 17:29), login and /api/visits verified. Cloudflare tunnel ingress for dr-jaffe.handclinic.co.il and app.handclinic.co.il now points at http://10.0.0.16:8090; the pre-change config is saved in ~/mr-standby/tunnel-config-backup.json. Nightly backup switched from deploy/sync_and_backup.sh (kubectl into db-0) to ~/meeting-recorder-backups/standby-backup.sh, which dumps the docker db and copies it to aws_01; the cluster cron line is commented PAUSED. Still down until ubuntu04 returns: Dr Limor, Dr Noa Barak, the demo clinic and start.handclinic.co.il (namespace recorder), plus the cluster-side test/integration refresh. When ubuntu04 is back, dump its db and reconcile the visits created on the standby before pointing the tunnel back.",
+    "rolledBack": null,
+    "meta": {
+      "files": 0,
+      "ins": 0,
+      "del": 0,
+      "author": "Simon"
+    }
+  },
+  {
    "tag": "pastarnak-law-first-20261201",
    "built": "2026-12-01 19:52",
    "commit": "4f30f41 2026-12-01 Open short pieces on two leaves, keep short pages compact, and let the tailnet preview load its styles",
