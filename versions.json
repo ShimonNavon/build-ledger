@@ -2,6 +2,27 @@
   "prod": "f63a689",
   "versions": [
     {
+      "tag": "7b6fceb-ha",
+      "built": "2026-12-08 17:45",
+      "commit": "7b6fceb (no app code change) - deploy: run the clinic recorder as four replicas on a CloudNativePG database",
+      "subject": "The Dr Jaffe recorder stops depending on a single server: four app copies, one per Ubuntu node, on one three-instance Postgres that fails over by itself",
+      "project": "meeting-recorder",
+      "url": "https://dr-jaffe.handclinic.co.il/",
+      "deployed": [
+        "prod",
+        "ha"
+      ],
+      "name": "🦴 Capitate",
+      "notes": "Why: the clinic died every time one machine hiccuped - ubuntu04's kubelet stopped accepting pods and its sshd refused connections, the ubuntu02 docker standby lost its DHCP address and its container died, and every recorder hostname sat behind a single node. Now namespace recorder-ha runs 4 app replicas (Deployment app, required podAntiAffinity on kubernetes.io/hostname, tolerating the control-plane taint) behind Service web; Cloudflare's dr-jaffe and app hostnames point at http://web.recorder-ha.svc.cluster.local:80. Data moved from the ubuntu02 docker standby into CloudNativePG 1.25.1 (operator in cnpg-system): Cluster pg, 3 instances on ubuntu01/02/03, local-path volumes, streaming replication, app connects to pg-rw, pg-node NodePort 30432 for out-of-cluster clients. The 29 visits were restored through restore-db3.sh (pg_dump 18 emits \\restrict tokens psql 17 cannot read, so they are stripped). Images: the local registry moved from ubuntu04 to ubuntu01 (100.66.219.81:5000, hostNetwork) and the registry-localhost socat DaemonSet republishes it as 127.0.0.1:5000 so containerd pulls localhost:5000/meeting-recorder:7b6fceb on every node; that image was pushed from ubuntu02's docker and is the build that was live on the standby. Failover was tested by deleting the primary pod: CNPG promoted pg-3 on ubuntu01, pg-rw followed it, all 29 visits intact, about three minutes of database downtime during the test. Nightly backups now run ha-backup.sh on ubuntu02 (pg_dump of the CNPG primary via pg-node 30432, 14 days local, 30 days on aws_01); the cron line was switched from standby-backup.sh. Manifests and runbook live in deploy/k8s/ha of the meeting-recorder repo (branch ha-recorder) and in ~/Developer/meeting-recorder-ha. Old stack: meeting-recorder-prod app scaled to 0, its db-0 keeps the pre-move snapshot; the docker standby app on ubuntu02 is stopped with its own snapshot for emergency rollback. Still single-node and needing a console look: ubuntu04 (kubelet accepts no pods, sshd refuses), which is why the fourth app replica is Pending, and the test/whatsapp/recorder-namespace hostnames that live only there.",
+      "rolledBack": null,
+      "meta": {
+        "files": 9,
+        "ins": 430,
+        "del": 0,
+        "author": "Simon"
+      }
+    },
+    {
       "tag": "standby-rebind-20261208",
       "built": "2026-12-08 16:55",
       "commit": "infra: no code change (compose port bind + tunnel ingress)",
