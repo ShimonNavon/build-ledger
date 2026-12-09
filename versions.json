@@ -2390,6 +2390,25 @@
         "del": 0,
         "author": "Simon"
       }
+    },
+    {
+      "tag": "437d6fa",
+      "built": "2026-12-09 23:41",
+      "commit": "437d6fa 2026-12-09 23:41:03 +0200 Rebuild New Media on the Orchard catalogue: 24k products, wizard, JSON/XML",
+      "subject": "New Media is now the Orchard desk: 24,197 products and 56,943 tracks imported one-way from new_media_sample, catalogue browse and artist search, audio and music-video wizard, Orchard fields, JSON/XML export — on its own Postgres and RustFS, with zero Magic/AWS connection.",
+      "project": "new-media",
+      "url": "https://new-media.navonsimon.com/",
+      "deployed": [
+        "new-media"
+      ],
+      "name": "New Media · Orchard Desk",
+      "notes": "Database new-media restored once from a 16 MB sample dump; ops.sql adds asset roles/video, product kind, video, sequences and audit. Full flow tested: catalogue search, artist search, NM-000001 audio release, NM-000002 music video, cover/audio/video attachments, territories, JSON and XML export, nightly 15.6 MB dump. No foreign servers; no Magic schemas.",
+      "meta": {
+        "files": 22,
+        "ins": 2490,
+        "del": 1266,
+        "author": "Simon"
+      }
     }
   ],
   "quips": [
