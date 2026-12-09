@@ -2371,6 +2371,25 @@
         "del": 565,
         "author": "Simon"
       }
+    },
+    {
+      "tag": "e18ce1c",
+      "built": "2026-12-09 23:06",
+      "commit": "e18ce1c 2026-12-09 23:06:27 +0200 New Media sandbox: dump, release wizard, JSON/XML export",
+      "subject": "New Media goes live as an isolated department sandbox: chunked drop of covers, audio and video into its own RustFS, a release wizard with local artist search, track auto-fill, contributors, artwork, review and a frozen JSON/XML export — on its own Postgres, with no Magic or AWS connection at all.",
+      "project": "new-media",
+      "url": "https://new-media.navonsimon.com/",
+      "deployed": [
+        "new-media"
+      ],
+      "name": "New Media · Sandbox Desk",
+      "notes": "Namespace new-media, NodePort 30170, dedicated Postgres 17 (20Gi) and RustFS 1.0.4 (50Gi, bucket new-media), nightly pg_dump. Full flow exercised after deploy: image + WAV upload, release, track, cover, producer, JSON and XML exports. Password protected; zero Magic/AWS connection.",
+      "meta": {
+        "files": 28,
+        "ins": 3227,
+        "del": 0,
+        "author": "Simon"
+      }
     }
   ],
   "quips": [
