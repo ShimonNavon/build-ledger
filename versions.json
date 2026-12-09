@@ -2,6 +2,18 @@
   "prod": "f63a689",
   "versions": [
     {
+      "tag": "36f2416",
+      "built": "2026-12-09 22:45",
+      "commit": "36f2416 - smoother ERD: eased 60fps zoom, pan dead zone, one redraw per frame, eased search jump",
+      "subject": "db-pil ERD feels smooth instead of jumpy",
+      "project": "db-pil",
+      "url": "https://db-pil.navonsimon.com/erd.html",
+      "deployed": [
+        "https://db-pil.navonsimon.com/erd.html"
+      ],
+      "notes": "Wheel zoom is exponential on trackpad deltas and animates to target; a click no longer nudges the canvas."
+    },
+    {
       "tag": "595b737",
       "built": "2026-12-09 22:30",
       "commit": "595b737 - the ERD tab: 30 entities, 47 FK edges with crow's feet, pan/zoom, click-to-pin, draggable tables",
