@@ -2,6 +2,19 @@
   "prod": "f63a689",
   "versions": [
     {
+      "tag": "8043528",
+      "built": "2026-12-09 22:10",
+      "commit": "8043528 - Orchard's own reference layer: 21 enum sets, a 1,029-pair genre tree, 558 type/role pairs, 243 countries, ISO codes",
+      "subject": "The schema sheet now carries the reference data: 30 tables instead of 18",
+      "project": "db-pil",
+      "url": "https://db-pil.navonsimon.com/",
+      "deployed": [
+        "https://db-pil.navonsimon.com/",
+        "https://db-pil.navonsimon.com/en.html"
+      ],
+      "notes": "4,815 of 4,835 product rows already match a valid (genre, subgenre) pair; the gap is 6 legacy genres and 1 subgenre."
+    },
+    {
       "tag": "500e3b0",
       "built": "2026-12-09 21:34",
       "commit": "500e3b0 - the schema sheet: 18 tables with columns, keys and measured fill rates, Hebrew RTL and English, zoom 60-400%",
@@ -9,8 +22,7 @@
       "project": "db-pil",
       "url": "https://db-pil.navonsimon.com/",
       "deployed": [
-        "https://db-pil.navonsimon.com/",
-        "https://db-pil.navonsimon.com/en.html"
+        "https://db-pil.navonsimon.com/"
       ],
       "notes": "Static nginx on ubuntu03 (NodePort 30163), edge nginx on ubuntu01; upstream moved to ubuntu03 because ubuntu04 is offline and every conf pointing at 100.126.164.46 returns 504."
     },
