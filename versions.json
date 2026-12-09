@@ -2,6 +2,19 @@
   "prod": "f63a689",
   "versions": [
     {
+      "tag": "500e3b0",
+      "built": "2026-12-09 21:34",
+      "commit": "500e3b0 - the schema sheet: 18 tables with columns, keys and measured fill rates, Hebrew RTL and English, zoom 60-400%",
+      "subject": "PIL DB Schema goes live at db-pil.navonsimon.com",
+      "project": "db-pil",
+      "url": "https://db-pil.navonsimon.com/",
+      "deployed": [
+        "https://db-pil.navonsimon.com/",
+        "https://db-pil.navonsimon.com/en.html"
+      ],
+      "notes": "Static nginx on ubuntu03 (NodePort 30163), edge nginx on ubuntu01; upstream moved to ubuntu03 because ubuntu04 is offline and every conf pointing at 100.126.164.46 returns 504."
+    },
+    {
       "tag": "778071d",
       "built": "2026-12-09 14:05",
       "commit": "778071d (image tag space1) - the Jaffe David M.D. logo and stamp, ברודצקי 43B, one אבחנה heading, no grey box, no צד/הערה row, room after the diagnosis",
