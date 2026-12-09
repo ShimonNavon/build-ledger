@@ -2,6 +2,18 @@
   "prod": "f63a689",
   "versions": [
     {
+      "tag": "d8b7c63",
+      "built": "2026-12-09 23:05",
+      "commit": "d8b7c63 - the relationship guide: the five core tables, what hangs off each, eight query recipes, four join rules",
+      "subject": "db-pil gets a guide tab written around the core tables",
+      "project": "db-pil",
+      "url": "https://db-pil.navonsimon.com/guide.html",
+      "deployed": [
+        "https://db-pil.navonsimon.com/guide.html"
+      ],
+      "notes": "Spine subaccount→project→product→track→asset with click-to-inspect attachments; queries assume the latest delivery is current."
+    },
+    {
       "tag": "36f2416",
       "built": "2026-12-09 22:45",
       "commit": "36f2416 - smoother ERD: eased 60fps zoom, pan dead zone, one redraw per frame, eased search jump",
