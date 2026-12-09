@@ -2278,6 +2278,25 @@
         "del": 443,
         "author": "Simon"
       }
+    },
+    {
+      "tag": "ae51ac0",
+      "built": "2026-12-09 17:40",
+      "commit": "2026-12-09 17:40 +0200",
+      "subject": "הקליטה becomes a wizard: drop the folder, click הבא six times, and the tabs fill themselves — areas, owners, shares, the sheet's own 40% deduction, agricultural value, metroka and stream coefficient, each value tagged with where it came from — then a preview of exactly what will change before one apply writes it, per-field hand-edit protection, and an undo that reverses the last apply change by change instead of wiping the project.",
+      "project": "moti-zayed-office",
+      "url": "https://mz-office.navonsimon.com/",
+      "deployed": [
+        "moti-zayed-office"
+      ],
+      "name": "מוטי זייד · 2026-12-09 קליטה as a wizard",
+      "notes": "Six steps at /p/<id>/intake: העלאה · בדיקה · הכרעות · השלמה · תצוגה מקדימה · סיום; the old digest and merge pages fold in and their URLs redirect. The office sheet now supplies its own inputs — שטח נכלל, שווי למ״ר חקלאי, מקדם מטרוקה, מקדם קרבה לנחל, the deduction from the heading ('הפרשה של 40%'), the locality above the header, the extract date, and liens from the notes column — so the 750 dump lands at 335,546 m² participating with 85 parcels, 369 owners and 86 documents, and the office's 40%/800 ₪ replaces the app's old 30%/350 defaults. Apply is one transaction with a change log (applies, apply_changes), per-field marks, tombstones for hand deletions, allocations protected, a fingerprint that refuses a stale preview, and an undo that leaves later hand edits alone. 103 tests, 13 of them apply/undo against a real database. Before the rollout the office database was backed up inside the pod to /data/backups/office-before-wizard-20261209T154741Z.db; the migration only adds columns and tables.",
+      "meta": {
+        "files": 12,
+        "ins": 3139,
+        "del": 565,
+        "author": "Simon"
+      }
     }
   ],
   "quips": [
