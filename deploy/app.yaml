@@ -11,7 +11,7 @@ spec:
   template:
     metadata: {labels: {app: build-ledger}}
     spec:
-      nodeSelector: {kubernetes.io/hostname: ubuntu04}
+      nodeSelector: {kubernetes.io/hostname: ubuntu02}
       containers:
       - name: nginx
         image: nginx:1.27.5-alpine

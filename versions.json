@@ -2,6 +2,18 @@
   "prod": "f63a689",
   "versions": [
     {
+      "tag": "metabase-ubuntu02",
+      "built": "2026-12-09 22:48",
+      "commit": "metabase-ubuntu02 - Metabase rescheduled from the stalled ubuntu04 to ubuntu02, edge upstream pinned to ubuntu03",
+      "subject": "PIL Metabase is back: moved off ubuntu04, edge points at ubuntu03",
+      "project": "pil-metabase",
+      "url": "https://pil-metabase.navonsimon.com/",
+      "deployed": [
+        "https://pil-metabase.navonsimon.com/"
+      ],
+      "notes": "Outage Dec 6-9: the app database on ubuntu02 was down until its Dec 8 reboot, Metabase crashlooped, then ubuntu04 stopped starting containers (sshd and Tailscale dead there too). App database intact after WAL recovery; both dashboards serve again."
+    },
+    {
       "tag": "d8b7c63",
       "built": "2026-12-09 23:05",
       "commit": "d8b7c63 - the relationship guide: the five core tables, what hangs off each, eight query recipes, four join rules",
