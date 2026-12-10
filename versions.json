@@ -11,7 +11,7 @@
       "deployed": [
         "https://demo-assessments.navonsimon.com/"
       ],
-      "notes": "Same app as mz-office, neutral brand ('איחוד וחלוקה · סביבת הדגמה'), password Demo123, fictional data only. Namespace mz-demo, NodePort 30156, data on an emptyDir: a CronJob deletes the pod at 20:00 Israel time, so uploads, edits and sessions disappear every evening. Edge nginx has noindex and a 6/min login throttle; Cloudflare tunnel route and DNS created. The office instance is unchanged."
+      "notes": "Same app as mz-office, neutral brand ('איחוד וחלוקה · סביבת הדגמה'), password Demo123, fictional data only. Namespace mz-demo, NodePort 30156, data on an emptyDir: a CronJob deletes the pod at 20:00 Israel time, so uploads, edits and sessions disappear every evening. Edge nginx has noindex and a 10/min login throttle; Cloudflare tunnel route and DNS created. The office instance is unchanged."
     },
     {
       "tag": "metabase-ubuntu02",
