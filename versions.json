@@ -2,6 +2,42 @@
   "prod": "f63a689",
   "versions": [
     {
+      "tag": "simon-it-9481f35",
+      "built": "2026-12-10 15:34",
+      "commit": "9481f35 - proof first: real certificates, no hero portrait, the public portfolio linked",
+      "subject": "The consultancy site leads with the real certificates, not the portrait",
+      "project": "simon-it-israel",
+      "url": "https://simon-it-israel.navonsimon.com/",
+      "deployed": [
+        "https://simon-it-israel.navonsimon.com/"
+      ],
+      "notes": "Hero is now the promise plus 71 systems / 100+ agents / 8 clients, with a 2x2 block of the actual IBM and Microsoft certificates; the portrait moved to the about block. The five real Coursera certificates open in a lightbox, the degree line carries the real Harvard crest and the page never spells the university name. Four cases each link to their page on public-projects.navonsimon.com/he (the public portfolio), the portfolio band and footer link it too, GitHub is footer-only, and the LinkedIn URL is corrected. New OG card without the portrait."
+    },
+    {
+      "tag": "simon-it-2",
+      "built": "2026-12-10 15:15",
+      "commit": "rewrite - Harvard University, crimson, credentials carousel, a third of the words",
+      "subject": "Simon's business site, rewritten to sell by proof",
+      "project": "simon-it-israel",
+      "url": "https://simon-it-israel.navonsimon.com/",
+      "deployed": [
+        "https://simon-it-israel.navonsimon.com/"
+      ],
+      "notes": "Second version, same day, after Simon's note. Harvard University is the headline claim (ALB, Computer Science, with the Extension School line kept on the tile and in JSON-LD); the credentials (Harvard crest, IBM AI Engineering, Microsoft SQL Server, SBCC, 100+ AI agents) run as one scrollable rail of five equal-sized tiles; palette is ivory + ink + crimson, no orange; the page keeps hero, rail, four numbers, one pull quote, three systems and a 15-minute fit call — roughly a third of the previous copy. Everything else was deleted rather than restyled."
+    },
+    {
+      "tag": "simon-it-1",
+      "built": "2026-12-10 14:58",
+      "commit": "7c669f8 - Simon IT: Hebrew RTL one-page site, portrait, deploy",
+      "subject": "The Simon IT Services business site in Hebrew",
+      "project": "simon-it-israel",
+      "url": "https://simon-it-israel.navonsimon.com/",
+      "deployed": [
+        "https://simon-it-israel.navonsimon.com/"
+      ],
+      "notes": "First version. Hebrew RTL, mobile-first one-pager selling IT work to businesses with 10-30 employees: hero with the portrait cut out of the living-room photo and recomposited on a paper backdrop, credentials band (Harvard ALB, IBM AI Engineering, Microsoft SQL Server), PIL music-rights office as the flagship case study, services, how-it-works, three engagement models, FAQ and a lead form that opens WhatsApp. Namespace simon-it, NodePort 30171, edge conf proxies to ubuntu03 because ubuntu04 is offline. No prices and no testimonials published yet."
+    },
+    {
       "tag": "demo-1948304",
       "built": "2026-12-10 14:00",
       "commit": "1948304 - demo: neutral brand, fictional seed, own namespace, nightly restart",
