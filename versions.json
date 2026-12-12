@@ -2,6 +2,20 @@
  "prod": "f63a689",
  "versions": [
   {
+   "tag": "pil-voice-1",
+   "built": "2026-12-12 18:35",
+   "commit": "first deploy: ElevenLabs phone agent, four tools, ops queue",
+   "subject": "The PIL office answers its own phone",
+   "project": "pil-voice",
+   "url": "https://pil-voice.navonsimon.com/",
+   "deployed": [
+    "https://pil-voice.navonsimon.com/",
+    "http://ubuntu03:30172/ops",
+    "https://projects.navonsimon.com/"
+   ],
+   "notes": "A Hebrew-speaking ElevenLabs agent on the office's Twilio number (+12566854391, imported into ElevenLabs): royalties for a year read live from new_pil_db with the periods covered, five office processes opened with a reference and service time, and a human handoff that becomes a callback item instead of a pretend transfer. Namespace pil-voice, NodePort 30172, SQLite on a PVC, read role pilvoice_ro on five core tables. Verified by simulated calls before the number went live: royalties 2025 for צברי הפקות (54,088.16 ILS, Aug–Sep 2025), a summary request (reference + one business day) and a callback. Identity is by name only for now; the read model has no client ID numbers or phones."
+  },
+  {
    "tag": "backup-agent-1",
    "built": "2026-12-12 20:20",
    "commit": "first deploy: restic repository and MCP status",
