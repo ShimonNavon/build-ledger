@@ -2,6 +2,32 @@
   "prod": "f63a689",
   "versions": [
     {
+      "tag": "simon-it-4",
+      "built": "2026-12-10 17:05",
+      "commit": "floating cut-out stage in the how section",
+      "subject": "The process section gets a figure that floats",
+      "project": "simon-it-israel",
+      "url": "https://simon-it-israel.navonsimon.com/",
+      "deployed": [
+        "https://simon-it-israel.navonsimon.com/",
+        "https://simon-it-israel.navonsimon.com/projects.html"
+      ],
+      "notes": "Replaces the meeting photo in 'איך עובדים' with a full-body cut-out of Simon floating inside an ink stage: crimson rings, a glow, four floating labels (15 דקות, אבחון, פיילוט, מסירה) and a slow idle float plus a small scroll parallax, both off under prefers-reduced-motion. The standing render cost 2 Higgsfield credits (41.49 left); the cut-out is a free Vision foreground lift saved as a 53 KB transparent WebP. The projects page now uses the workshop shot for the Knesset case, so meeting.jpg is gone and the image folder sits at 564 KB."
+    },
+    {
+      "tag": "simon-it-3",
+      "built": "2026-12-10 16:40",
+      "commit": "rewrite - why me, timeline, stages, pricing, projects page, six generated photos",
+      "subject": "Simon's site becomes a personal-brand sales page",
+      "project": "simon-it-israel",
+      "url": "https://simon-it-israel.navonsimon.com/",
+      "deployed": [
+        "https://simon-it-israel.navonsimon.com/",
+        "https://simon-it-israel.navonsimon.com/projects.html"
+      ],
+      "notes": "Third revision. Adds a why-me section argued from his own record, a seven-stop timeline, four process stages, three published price points (2,900 / from 14,000 / from 2,900 monthly), a projects page with PIL, Callex and Knesset case studies, and a courses/club 'coming soon' band. Six photographs were generated with Higgsfield nano_banana_pro from his own photos at 2 credits each (12 total, 43.49 of 55.49 credits left). Soul ID training skipped: 20 clean reference photos were required and only 11 casual ones existed. No testimonials yet."
+    },
+    {
       "tag": "simon-it-9481f35",
       "built": "2026-12-10 15:34",
       "commit": "9481f35 - proof first: real certificates, no hero portrait, the public portfolio linked",
@@ -2455,6 +2481,25 @@
         "files": 22,
         "ins": 2490,
         "del": 1266,
+        "author": "Simon"
+      }
+    },
+    {
+      "tag": "a1d5050",
+      "built": "2026-12-12 17:10",
+      "commit": "a1d5050 2026-12-12 17:10:09 +0200 Fleet health: MCP server + dashboard for every machine and service",
+      "subject": "One snapshot of every machine and service Simon runs: 11 tailnet hosts, 5 core services, all Kubernetes nodes and workloads and the MCP servers, served as an MCP server and a self-refreshing dashboard.",
+      "project": "health",
+      "url": "http://ubuntu03:30128/",
+      "deployed": [
+        "health"
+      ],
+      "name": "Health · Fleet Watch",
+      "notes": "Namespace health, NodePort 30128, python:3.13-alpine running a ConfigMap script, read-only ServiceAccount. Checks need no keys: TCP to tailnet hosts, HTTP to in-cluster Services, the Kubernetes API, and the registry's own /v0/servers. Tools: summary, problems, target, snapshot, dashboard — in the registry gateway and directly in OpenCode. First run already showed the real state: ubuntu02 NotReady, 23 workloads without ready pods, build-ledger and ai-dj down.",
+      "meta": {
+        "files": 6,
+        "ins": 1028,
+        "del": 0,
         "author": "Simon"
       }
     }
