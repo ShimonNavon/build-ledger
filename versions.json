@@ -2,6 +2,40 @@
  "prod": "f63a689",
  "versions": [
   {
+   "tag": "f6114c8",
+   "built": "2026-12-16 16:30",
+   "commit": "f6114c8 - app code fa4f122; prod rollout now targets recorder-ha and keeps ha-backup.sh in cron",
+   "subject": "The doctor's 15 Dec fixes reach the clinic: email straight from the app, a bigger logo, dictation-tuned notes and a credits watch",
+   "project": "meeting-recorder",
+   "url": "https://dr-jaffe.handclinic.co.il/",
+   "deployed": [
+    "prod",
+    "ha"
+   ],
+   "name": "🪢 A2 Pulley",
+   "notes": "Why: the 15 Dec commit fa4f122 sat on GitHub prod for a day because the prod GitHub Actions job still rolled the retired namespace meeting-recorder-prod and then polled 127.0.0.1:8000 for health, which answered 502 through the moved tunnel, so it rolled back every time. Now deploy/rollout.sh maps prod to recorder-ha: it patches deployment/app, waits for the rolling update over its 3 replicas, waits for old terminating pods to disappear, and checks https://dr-jaffe.handclinic.co.il/api/health through the public tunnel the doctor uses. A RoleBinding ci-deployer in recorder-ha lets the runner's deployer service account patch it. The prod workflow step installs deploy/k8s/ha/ha-backup.sh (brought into prod with the rest of the HA manifests) and writes the active 03:00 cron to ha-backup.sh instead of the old sync_and_backup.sh, which would have pointed backups back at the retired stack. App changes in fa4f122: the summary PDF is emailed directly from the clinic mailbox on the clinic PC (phone/tablet keep the share sheet), the logo is larger on login and top bar, dictation fixes and keyterms for recent real visits, notes tuned for dictated visits, and /api/health deep checks warn when OpenRouter credits or ElevenLabs characters run low. Verified: GitHub Actions run 49819321168 green (tests + deploy), recorder-ha runs image f6114c8 on 3 pods, /api/health ok, cron has ha-backup.sh and the watcher.",
+   "rolledBack": null,
+   "meta": {
+    "files": 35,
+    "ins": 861,
+    "del": 84,
+    "author": "Simon"
+   }
+  },
+  {
+   "tag": "roomscan-1",
+   "built": "2026-12-16 11:31",
+   "commit": "c22a104",
+   "subject": "First interactive LiDAR room tour",
+   "project": "roomscan",
+   "url": "https://roomscan.navonsimon.com/",
+   "deployed": [
+    "https://roomscan.navonsimon.com/"
+   ],
+   "name": "Room Scan · First Look",
+   "notes": "Three.js room model and photo viewpoints, served privately from Kubernetes through Cloudflare."
+  },
+  {
    "tag": "pil-voice-1",
    "built": "2026-12-12 18:35",
    "commit": "first deploy: ElevenLabs phone agent, four tools, ops queue",
