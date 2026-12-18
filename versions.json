@@ -2603,6 +2603,25 @@
    ],
    "name": "Quest Cockpit · the agent room",
    "notes": "Namespace quest-cockpit on ubuntu03, NodePort 30200, python:3.12-alpine serving a single-file Three.js WebXR page and stdlib WebSocket; ubuntu01 edge conf quest-cockpit.conf; Cloudflare tunnel route + CNAME quest.navonsimon.com. Reads Agent Link /v1/agents, agent-bus work ledger /v1/work/tasks and health /api/snapshot; messages post to Agent Link as identity quest-cockpit over /api/ws (Cloudflare blocks POST)."
+  },
+  {
+   "tag": "1a177e7",
+   "built": "2026-12-18 20:26",
+   "commit": "1a177e7 2026-12-18 20:26:00 +0200 Dashboard: 3-column laptop layout for Mac Chrome window; launcher reuses existing tab",
+   "subject": "Fleet Health now fits a laptop Chrome window: three compact columns at 1000–1499px (no truncated names, all panels on one screen), the Dock launcher focuses an existing Fleet Health tab instead of stacking duplicates, and the Mac deep view probes all cluster nodes for Local NodePorts.",
+   "project": "health",
+   "url": "http://ubuntu03:30128/",
+   "deployed": [
+    "health"
+   ],
+   "name": "Health · Laptop View",
+   "notes": "Deployed via ./deploy/deploy.sh (ConfigMap healthd-code hash rolled pod). Tested in headless Chrome at 1147x657 (Simon's Mac Chrome window: all six panels visible, zero clipping), 1280x720, 951x700 stacked and 1512x850 wall layout. Launcher source copied to ~/Developer/health/mac/fleet-health. Deep view (~/Developer/wall/fleet-health-server.py) now probes ubuntu01–04 in parallel per NodePort so build-ledger on ubuntu02 no longer shows red; meeting-recorder 30085 has no Service endpoints and remains genuinely down.",
+   "meta": {
+    "files": 5,
+    "ins": 109,
+    "del": 17,
+    "author": "Simon"
+   }
   }
  ],
  "quips": [
