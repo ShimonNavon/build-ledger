@@ -2,6 +2,19 @@
  "prod": "f63a689",
  "versions": [
   {
+   "tag": "kibuy-demo-20261218",
+   "built": "2026-12-18 11:00",
+   "commit": "initial deploy 2026-12-18",
+   "subject": "First demo site for the fire-safety and plumbing systems contractors association, built like Tami.",
+   "project": "kibuy",
+   "url": "https://kibuy.navonsimon.com/",
+   "deployed": [
+    "kibuy"
+   ],
+   "name": "kibuy · 2026-12-18 the demo page",
+   "notes": "One Hebrew RTL static page in namespace kibuy on NodePort 30174 behind the ubuntu01 Cloudflare tunnel. Content is public only: the association's Facebook page (logo cut from its invitation graphic, real photos, phone 053-249-6818, 175 followers, posts from Feb 2026 on training and the Knesset National Security Committee, the 1.12.2026 Housing Culture Company meeting, and the 24.12.2026 round-table invitation), the Registrar of Nonprofits record (עמותה 580705523, registered 26.7.2020, Mazor) and the Dec 2026 מגה מבנים article. noindex until the owner approves."
+  },
+  {
    "tag": "f6114c8",
    "built": "2026-12-16 16:30",
    "commit": "f6114c8 - app code fa4f122; prod rollout now targets recorder-ha and keeps ha-backup.sh in cron",
@@ -2564,6 +2577,32 @@
     "del": 0,
     "author": "Simon"
    }
+  },
+  {
+   "tag": "naor-newsletter-20261218",
+   "built": "2026-12-18 13:14",
+   "commit": "initial deploy 2026-12-18",
+   "subject": "Sample weekly Torah newsletter for Naor Brown (Parashat Vayigash): zoomable images, live source links, weekly calendar and a Gmail-native delivery pitch.",
+   "project": "naor-brown-newsletter",
+   "url": "https://newsletter.navonsimon.com/",
+   "deployed": [
+    "newsletter"
+   ],
+   "name": "Naor · Parashat Vayigash",
+   "notes": "Static demo page for the Naor Brown newsletter pitch: namespace newsletter on ubuntu03, NodePort 30175, nginx:stable-alpine assembled from ConfigMaps site-html/site-assets-a/site-assets-b; ubuntu01 edge conf newsletter.conf; Cloudflare tunnel route + CNAME newsletter.navonsimon.com. Two Higgsfield nano_banana_3 images (Vayigash reunion, Shabbat table) with self-hosted Frank Ruhl Libre + Heebo and a click-to-zoom lightbox (#zoom opens the cover). Calendar times verified via Hebcal for Tel Aviv: Vayigash 16:19/17:19, Asara B'Tevet 05:19-16:55, Vayechi 16:22/17:23. Sample Torah text is illustrative, not Naor's. Pitch draft sent to Simon only (Gmail 1a288e095c03e029); not sent to Naor. Source: ~/Developer/naor-brown-newsletter."
+  },
+  {
+   "tag": "quest-cockpit-20261218",
+   "built": "2026-12-18 18:25",
+   "commit": "initial deploy 2026-12-18",
+   "subject": "Quest Cockpit: a WebXR room around the Agent Link fleet showing live agents, work ledger, fleet health and messaging agents from the headset.",
+   "project": "quest-cockpit",
+   "url": "https://quest.navonsimon.com/",
+   "deployed": [
+    "quest-cockpit"
+   ],
+   "name": "Quest Cockpit · the agent room",
+   "notes": "Namespace quest-cockpit on ubuntu03, NodePort 30200, python:3.12-alpine serving a single-file Three.js WebXR page and stdlib WebSocket; ubuntu01 edge conf quest-cockpit.conf; Cloudflare tunnel route + CNAME quest.navonsimon.com. Reads Agent Link /v1/agents, agent-bus work ledger /v1/work/tasks and health /api/snapshot; messages post to Agent Link as identity quest-cockpit over /api/ws (Cloudflare blocks POST)."
   }
  ],
  "quips": [

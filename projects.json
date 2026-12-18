@@ -1,6 +1,33 @@
 {
  "projects": [
   {
+    "slug": "roomscan",
+    "name": "Room Scan",
+    "ledgerName": "Room Scan",
+    "blurb": "An interactive tour of an iPhone LiDAR room scan with original photo viewpoints.",
+    "category": "projects",
+    "status": "live",
+    "emoji": "🏠",
+    "tags": [
+      "Three.js",
+      "LiDAR",
+      "Kubernetes"
+    ],
+    "links": [
+      {
+        "label": "Open",
+        "url": "https://roomscan.navonsimon.com/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/ShimonNavon/roomscan"
+      }
+    ],
+    "note": "Private projects login",
+    "year": 2026,
+    "repo": "roomscan"
+  },
+  {
    "slug": "moti-zayed-office",
    "name": "מוטי זייד · איחוד וחלוקה",
    "ledgerName": "Moti Zayed · Re-parcellation",
