@@ -2642,6 +2642,26 @@
     "del": 29,
     "author": "Simon"
    }
+  },
+  {
+   "tag": "9578100",
+   "built": "2026-12-20 16:55",
+   "commit": "9578100 2026-12-20 16:52 +0200",
+   "subject": "הערות רישום easier to read: each note is now one sentence — action, beneficiary (ת.ז), date, שטר, then details (amount, תיק, תאריך, original deed, זיקת הנאה) and remarks — instead of a stream of extracted fragments, and the field gets its own full-width auto-growing block instead of a clipped cell in the numeric grid.",
+   "project": "moti-zayed-office",
+   "url": "https://mz-office.navonsimon.com/",
+   "deployed": [
+    "moti-zayed-office",
+    "https://demo-assessments.navonsimon.com/"
+   ],
+   "name": "מוטי זייד · 2026-12-20 הערות רישום readable",
+   "notes": "tabu.note_display composes from the printed pieces (pypdf returns each line's fragments left-to-right; reversed per line), clause fragments of הערה לפי סעיף read as 11(א)2 or 11, 12, remarks as 'הערות: … · על הבעלות של: …'; unknown shapes keep the printed text. Stored as tabu_notes.display (new column) and used for liens, findings and the exported מקטע column; raw kept for audit. Entering tab and wizard step 4 now render liens in a full-width textarea.liens-text block (min-height 96px, auto-grows via app.js; step 4 notes moved out of the numeric table into a card). Live: reparse-notes 1 all → 21/21 notes with display; apply-liens 1 → 16 parcels updated to the readable text (apply id 3, undoable). Tests 141 pass. Demo redeployed on the same commit.",
+   "meta": {
+    "files": 12,
+    "ins": 377,
+    "del": 41,
+    "author": "Simon"
+   }
   }
  ],
  "quips": [
