@@ -2622,6 +2622,26 @@
     "del": 17,
     "author": "Simon"
    }
+  },
+  {
+   "tag": "cd33ce7",
+   "built": "2026-12-20 16:26",
+   "commit": "cd33ce7 2026-12-20 16:25 +0200",
+   "subject": "הערות רישום: the \"הערות\" section of every uploaded נסח (הערות אזהרה, צווי מניעה ועיקול, הערות מס, זיקות הנאה) is now read and fills שעבודים / הערות רישום per parcel alongside the sheet's liens column, reported in בדיקה, ask a decision when the two differ, and the already-uploaded 85 נסחים of כפר יאסיף were backfilled so 16 parcels now show their 21 notes without re-uploading.",
+   "project": "moti-zayed-office",
+   "url": "https://mz-office.navonsimon.com/",
+   "deployed": [
+    "moti-zayed-office",
+    "https://demo-assessments.navonsimon.com/"
+   ],
+   "name": "מוטי זייד · 2026-12-20 הערות רישום from the נסחים",
+   "notes": "tabu.py page_notes keeps each note as printed (labels stripped, raw text in the new tabu_notes table, structured kind/name/date/deed beside it). digest reports notes as info and flags sheet-liens vs נסח-notes disagreements. merge makes liens a two-reading fact (נסח proposed first, then sheet's distinct liens per parcel), a step-3 decision when they differ, edits win; the 200-char clip on liens is lifted to 2000 and the field is a textarea in step 4 and the entering tab. New CLI: server.py reparse-notes [batch] and server.py apply-liens <batch> (refuses if anything but liens would change or a decision waits). Live: reparse-notes 1 → 85 files, 21 notes in 16 files; apply-liens 1 → 16 parcels updated, 369 owners untouched, undoable from סיום. Demo redeployed on the same commit. Tests 133 pass.",
+   "meta": {
+    "files": 13,
+    "ins": 675,
+    "del": 29,
+    "author": "Simon"
+   }
   }
  ],
  "quips": [
