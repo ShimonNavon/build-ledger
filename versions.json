@@ -2662,6 +2662,26 @@
     "del": 41,
     "author": "Simon"
    }
+  },
+  {
+   "tag": "a43a4b8",
+   "built": "2026-12-21 11:24",
+   "commit": "a43a4b8 2026-12-21 11:24 +0200",
+   "subject": "Excel export now shows הערות רישום in full: the שעבודים column in מקטע is wider and wrapped with row heights sized to its notes, and a new הערות רישום sheet lists every parcel's notes one per row.",
+   "project": "moti-zayed-office",
+   "url": "https://mz-office.navonsimon.com/",
+   "deployed": [
+    "moti-zayed-office",
+    "https://demo-assessments.navonsimon.com/"
+   ],
+   "name": "מוטי זייד · 2026-12-21 Excel notes",
+   "notes": "export.py: column G width 15→34, liens cell uses new xlsx wrap style (wrapText, RTL, bordered) with row height from wrapped line count (capped 409pt); new sheet הערות רישום (גוש, חלקה, הערה — one row per note, wrapped, sized rows, freeze header, 'אין הערות רישום' when empty). Export page copy lists four sheets. calc.py untouched. Tests 147 pass including openpyxl readback. Deployed to production and demo; demo export verified to contain the sheet and wrap style.",
+   "meta": {
+    "files": 4,
+    "ins": 97,
+    "del": 4,
+    "author": "Simon"
+   }
   }
  ],
  "quips": [
