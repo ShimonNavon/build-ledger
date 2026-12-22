@@ -2714,6 +2714,25 @@
         "del": 5,
         "author": "Simon"
       }
+    },
+    {
+      "tag": "279fa7a",
+      "built": "2026-12-22 15:25",
+      "commit": "279fa7a 2026-12-22 15:23 +0200",
+      "subject": "שאל את הקוקפיט restyled as a docked workspace panel: top-bar trigger instead of a floating pill, chat column on the left that pushes content on desktop, aligned header, rounded composer and a full-height sheet on mobile.",
+      "project": "magic-cockpit",
+      "url": "https://pil-magic.taild0c3c3.ts.net/",
+      "deployed": [
+        "pil-magic"
+      ],
+      "name": "magic-cockpit · 2026-12-22 שאל את הקוקפיט docked",
+      "notes": "Top-bar ghost button on every screen; desktop chat is a sticky third column (clamp 360-420px) with no overlap with main/topbar; <=1100px full-height overlay sheet; centered welcome state and composer with inline send. Verified live via Playwright at 1440px and 390px (overlap 0, header 84px vs topbar 86px, thread persists across tabs, live answer 390,653 works).",
+      "meta": {
+        "files": 4,
+        "ins": 101,
+        "del": 55,
+        "author": "Simon"
+      }
     }
   ],
   "quips": [
