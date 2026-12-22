@@ -2729,8 +2729,8 @@
       "notes": "Top-bar ghost button on every screen; desktop chat is a sticky third column (clamp 360-420px) with no overlap with main/topbar; <=1100px full-height overlay sheet; centered welcome state and composer with inline send. Verified live via Playwright at 1440px and 390px (overlap 0, header 84px vs topbar 86px, thread persists across tabs, live answer 390,653 works).",
       "meta": {
         "files": 4,
-        "ins": 101,
-        "del": 55,
+        "ins": 66,
+        "del": 34,
         "author": "Simon"
       }
     }
