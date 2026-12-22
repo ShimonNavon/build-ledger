@@ -2695,6 +2695,25 @@
       ],
       "name": "land-watch · 2026-12-21 First light",
       "notes": "New agent on cluster: namespace land-watch (NodePort 30182, PVC land-watch-data, image python:3.12-slim, code via ConfigMaps). Python stdlib only. Fetches land.com through the Mac browser relay (LaunchAgent com.simon.land-watch-relay driving Agent Desk Chrome, tailnet :8777) because Akamai 403s curl/Jina/headless. Parses JSON-LD (price, acres, coords, seller, finance), downloads 28 photos with browser headers, enriches with Open-Meteo elevation grid, FEMA flood, USDA soil, USGS water, Open-Meteo climate and solar geometry, draws 5 SVG boards (vision, site plan on Esri imagery, terrain & sun, buildable envelope, today collage) and an OpenRouter google/gemini-3-pro-image concept (~$0.14, caps $0.75/property and $5/month). UI, JSON API, CLI bin/land-watch and MCP (profile_property, list_profiles, get_profile, generate_concept, get_spend) all live; MCP in registry as land-watch. Tested end to end on listing 28326896."
+    },
+    {
+      "tag": "f531e82",
+      "built": "2026-12-22 15:05",
+      "commit": "f531e82 2026-12-22 15:06 +0200",
+      "subject": "Magic Cockpit gets שאל את הקוקפיט: a Hebrew chat drawer on every screen that knows the tab and filters you are on, answers from read-only cockpit queries through OpenRouter, and follows the thread between tabs.",
+      "project": "magic-cockpit",
+      "url": "https://pil-magic.taild0c3c3.ts.net/",
+      "deployed": [
+        "pil-magic"
+      ],
+      "name": "magic-cockpit · 2026-12-22 שאל את הקוקפיט",
+      "notes": "app/chat.py is a stdlib OpenRouter tool-calling loop with 17 read-only tools mapped to app/repo.py (no SQL from the model, no write path); POST /api/chat streams SSE with rate limit and tool-round cap; drawer in app/static/* carries page context and sessionStorage thread across tabs; compose.yml passes OPENROUTER_API_KEY/CHAT_MODEL from the box .env. Deployed by GitHub Actions build.yml to the PIL box (self-hosted runner): 43 tests green, live question answered in ~4s, Playwright check passed on desktop and mobile.",
+      "meta": {
+        "files": 9,
+        "ins": 1177,
+        "del": 5,
+        "author": "Simon"
+      }
     }
   ],
   "quips": [
