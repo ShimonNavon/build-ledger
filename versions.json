@@ -2752,6 +2752,25 @@
         "del": 25,
         "author": "Simon"
       }
+    },
+    {
+      "tag": "fd0288e",
+      "built": "2026-12-22 16:05",
+      "commit": "fd0288e 2026-12-22 15:47 +0200",
+      "subject": "פיל לומד להוריד אקסל: קישורי .xlsx לכל מסך — יצירות, אמנים, חברות, דיסקים, השמעות (חוברת סיכום), עשרת הדוחות, תיקונים וביקורת, עם אותם סינונים; הקובץ נוצר בקליק בעברית מימין לשמאל.",
+      "project": "magic-cockpit",
+      "url": "https://pil-magic.taild0c3c3.ts.net/",
+      "deployed": [
+        "pil-magic"
+      ],
+      "name": "magic-cockpit · 2026-12-22 פיל מוריד אקסל",
+      "notes": "app/xlsx.py is a stdlib zipfile/XML workbook writer (RTL sheet views, bold frozen header, autofilter, widths, numeric cells, multi-sheet); app/exports.py defines whitelisted datasets, 10k row cap and GET /export.xlsx generation on click; export_excel chat tool returns link+counts; chat renders .xlsx links as download chips. Verified live: direct endpoint + openpyxl parse for works (3,663 rows, RTL), plays (5 sheets), report 1 (300 rows); Playwright asked פיל in chat, clicked chip, downloaded Hebrew-named file and parsed it. 63 tests green.",
+      "meta": {
+        "files": 10,
+        "ins": 1023,
+        "del": 6,
+        "author": "Simon"
+      }
     }
   ],
   "quips": [
