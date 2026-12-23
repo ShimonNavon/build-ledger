@@ -2904,6 +2904,26 @@
         "del": 1,
         "author": "Simon"
       }
+    },
+    {
+      "tag": "7ba1902",
+      "built": "2026-12-23 19:54",
+      "commit": "7ba1902 2026-12-23 +0200",
+      "subject": "עוזר המרפאה: drag anywhere + remember place, working OpenRouter API, clinic date; AI ball; CRM off",
+      "project": "meeting-recorder",
+      "url": "https://dr-jaffe.handclinic.co.il/",
+      "deployed": [
+        "recorder-ha",
+        "https://dr-jaffe.handclinic.co.il/"
+      ],
+      "name": "ד״ר יפה · 2026-12-23 עוזר המרפאה זזה ונשארת במקום",
+      "notes": "עוזר המרפאה fixed and made movable: OpenRouter call no longer crashes on the Hebrew X-Title (UTF-8 header bytes) and uses MR_OPENROUTER_URL; bubble and chat window drag anywhere around the page and remember their position/open state in localStorage (RTL-safe physical positioning); model gets the clinic date so היום/החודש answers work; AI ball shows AI text. CRM tab hidden behind MR_CRM_ENABLED=0.",
+      "meta": {
+        "files": 14,
+        "ins": 314,
+        "del": 53,
+        "author": "Simon"
+      }
     }
   ],
   "quips": [
