@@ -2884,6 +2884,26 @@
         "del": 0,
         "author": "Simon"
       }
+    },
+    {
+      "tag": "c71d16e",
+      "built": "2026-12-23 19:35",
+      "commit": "c71d16e 2026-12-23 +0200",
+      "subject": "Add clinic CRM and smart inbox (clinic-mail proxy + AI reply drafts)",
+      "project": "meeting-recorder",
+      "url": "https://dr-jaffe.handclinic.co.il/",
+      "deployed": [
+        "recorder-ha",
+        "https://dr-jaffe.handclinic.co.il/"
+      ],
+      "name": "ד״ר יפה · 2026-12-23 CRM + תיבת מייל חכמה",
+      "notes": "Clinic CRM tab (leads, stages, activities, follow-up summary) + smart inbox proxying clinic-mail with AI reply drafts (never auto-sent).",
+      "meta": {
+        "files": 10,
+        "ins": 682,
+        "del": 1,
+        "author": "Simon"
+      }
     }
   ],
   "quips": [
