@@ -2811,6 +2811,26 @@
         "del": 454,
         "author": "Simon"
       }
+    },
+    {
+      "tag": "6a5b2cd",
+      "built": "2026-12-23 13:50",
+      "commit": "6a5b2cd 2026-12-23 +0200",
+      "subject": "Demo is now a complete, balanced example: measured areas within tolerance, 25 plots (17 above the line, 8 public), 81 allocations giving every owner their exact entitlement, zero warnings — and the Excel export was verified end to end.",
+      "project": "moti-zayed-office",
+      "url": "https://demo-assessments.navonsimon.com/",
+      "deployed": [
+        "mz-demo",
+        "https://demo-assessments.navonsimon.com/"
+      ],
+      "name": "מוטי זייד · 2026-12-23 complete demo",
+      "notes": "tools/make_demo_seed.py builds seed/demo_1_2.json with 5 parcels (253,242 m²), measured scope 253,000 m² (factor 1.000957), 57 owners (only the State lacks an ID) and consistent fake הערות. 25 plots total exactly 253,242 m² and 88,634,700 ₪; all plots allocated, plot weights sum to 1, every owner delta under 0.01%. tests/test_demo_seed.py asserts zero warnings and a clean 4-sheet Excel export; all 159 tests pass. Live demo verified clean on every page and the downloaded Excel checked with openpyxl: 4 sheets, 85 formulas with cached values, no error cells, notes sheet 13 rows, summary says no חריגות. Office still password-gated.",
+      "meta": {
+        "files": 4,
+        "ins": 1061,
+        "del": 67,
+        "author": "Simon"
+      }
     }
   ],
   "quips": [
