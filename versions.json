@@ -2771,6 +2771,26 @@
         "del": 6,
         "author": "Simon"
       }
+    },
+    {
+      "tag": "bbeb02b",
+      "built": "2026-12-23 11:35",
+      "commit": "bbeb02b 2026-12-23 +0200",
+      "subject": "Excel export opens cleanly in Microsoft Excel again: the print header/footer element was moved to its schema position after pageSetup, and '&' in a project name is doubled in the header.",
+      "project": "moti-zayed-office",
+      "url": "https://mz-office.navonsimon.com/",
+      "deployed": [
+        "moti-zayed-office",
+        "https://demo-assessments.navonsimon.com/"
+      ],
+      "name": "מוטי זייד · 2026-12-23 Excel opens clean",
+      "notes": "Windows Excel showed 'we found a problem with some content' and offered recovery on the workbook downloaded from the export page. Cause: the Polish-workbook commit (ea5a2b6) added <headerFooter> before <pageMargins>/<pageSetup>; OOXML requires headerFooter after pageSetup, and Excel is strict about child order. xlsx.py now emits pageMargins → pageSetup → headerFooter; empty numFmts removed; export.py doubles & in the header project name. Added tests/test_export.py ExcelSchemaOrder checking element order on every sheet and header ampersand escaping. Deployed office and demo, both rolled out.",
+      "meta": {
+        "files": 3,
+        "ins": 41,
+        "del": 6,
+        "author": "Simon"
+      }
     }
   ],
   "quips": [
