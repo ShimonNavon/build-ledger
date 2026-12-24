@@ -2,6 +2,19 @@
  "prod": "f63a689",
  "versions": [
   {
+   "tag": "pil-ideas-20261224",
+   "built": "2026-12-24 19:40",
+   "commit": "486ba8f",
+   "subject": "Daily PIL creative-ideas email agent",
+   "project": "pil-ideas",
+   "url": "",
+   "deployed": [
+    "pil-ideas"
+   ],
+   "name": "pil-ideas · 2026-12-24 PIL daily creative ideas",
+   "notes": "Local Mac agent (launchd 08:00 daily): OpenRouter claude-sonnet-4.6 generates 5 Hebrew creative ideas for פי״ל across rotating lanes with dedupe history (sqlite), a Hebrew editor pass proofreads, renders a branded RTL HTML email from the pil client profile, and sends via newsletter-send / gmail_mcp.py send. First batch sent 2026-12-24 to navonsimon1@gmail.com (pil-ideas-2026-12-24-01). Cost ~$0.06/day."
+  },
+  {
    "tag": "simon-crm-20261223",
    "built": "2026-12-23 15:35",
    "commit": "0695fb5 + images 20261223-2",
