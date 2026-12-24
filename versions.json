@@ -3092,6 +3092,26 @@
     "del": 12,
     "author": "Simon"
    }
+  },
+  {
+   "tag": "openclaw-jobs-20261224",
+   "built": "2026-12-24 19:45",
+   "commit": "openclaw 2026.12.14 + crm-jobs + security-postgres",
+   "subject": "CRM bridges and security-approvals moved off the Mac into the openclaw pod",
+   "project": "openclaw",
+   "url": "https://openclaw.tail32418c.ts.net/",
+   "deployed": [
+    "openclaw",
+    "https://openclaw.tail32418c.ts.net/"
+   ],
+   "name": "openclaw · 2026-12-24 CRM and security jobs on ubuntu03",
+   "notes": "Third container crm-jobs in the openclaw Deployment runs crm-intake bridge, WhatsApp bridge, daily digest/brief, Sunday sweep and 30-min stripe sync via crm-supervisor.py ConfigMap; installs poppler/ffmpeg/postgresql-client and Stripe CLI at start; exports psql wrapper to /data/tools/psql/bin. security_scan Postgres database moved from Mac to security-postgres deployment in openclaw namespace; approvals MCP restored in openclaw.json; weekly_check points at healthd.health.svc.cluster.local. SSH config/keys and hostAliases added so yafa-monitor collector and security-warden work from the cluster. All ai.openclaw LaunchAgents on the Mac disabled/moved to ~/Library/LaunchAgents/disabled.openclaw/. Known gap: stripe sync needs a Stripe API key on the server (Mac used Keychain).",
+   "meta": {
+    "files": 7,
+    "ins": 380,
+    "del": 30,
+    "author": "Simon"
+   }
   }
  ],
  "quips": [
