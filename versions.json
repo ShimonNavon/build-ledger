@@ -3125,6 +3125,20 @@
     "del": 30,
     "author": "Simon"
    }
+  },
+  {
+   "tag": "land-agent-6b8d7fe",
+   "built": "2026-12-24 20:17",
+   "commit": "6b8d7fe 2026-12-24T18:15:00Z",
+   "subject": "Land Agent: always-on land.com scout on k8s with Land Watch profiles, email digest and tailnet monitor page",
+   "project": "land-agent",
+   "url": "https://land-agent.tail32418c.ts.net/",
+   "deployed": [
+    "land-agent",
+    "https://land-agent.tail32418c.ts.net/"
+   ],
+   "name": "land-agent · 2026-12-24 Scout",
+   "notes": "New agent on cluster: namespace land-agent (NodePort 30187, PVC land-agent-data 1Gi, python:3.12-slim, ConfigMaps), tailnet subdomain https://land-agent.tail32418c.ts.net/. Every 6h it reads land.com search pages through the Mac browser relay (land-watch relay extended for public search pages), screens new listings against criteria ($500-$12,000, 0.5-5 acres, any state; editable), pre-scores value/terms/features/flags, profiles the top 3 new matches via Land Watch /api/profiles with concept=false (free), computes a final score, queues a digest email, and posts one Agent Link line to fedora-simon. The Mac LaunchAgent com.simon.land-agent-mail polls the outbox and sends via visual-email (welcome + first digest delivered). LLM digest polish via OpenRouter anthropic/claude-sonnet-5.5, $0.03/call estimate, $5/month cap, deterministic fallback. Monitor page shows ranked shortlist, score breakdowns, Land Watch checks, criteria editor, saved searches, runs, email log and spend; API, CLI and MCP (land-agent in registry) live. First run: 50 listings, 7 matches, 3 profiled (1.56 ac Deming NM $3,600 score 77; 1 ac Meadview AZ $8,000 score 71; 0.68 ac Hartsel CO $8,900 score 37). Nothing is sent to sellers."
   }
  ],
  "quips": [
