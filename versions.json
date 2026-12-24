@@ -3037,6 +3037,48 @@
    ],
    "name": "achim-anachnu · 2026-12-24 the bridge",
    "notes": "One-page Hebrew RTL sample for the association Achim Anachnu Bnei Avraham (ע״ר, registration 580851285). Content and visual language come only from the client's tri-fold brochure and Amutot Registrar certificate sent on WhatsApp: navy, Moroccan red, green and gold, zellige pattern, logo in a gold arch, vision and human mosaic, five goals, ten-person team, join block with WhatsApp/email/membership PDF. Static nginx in namespace achim-anachnu, NodePort 30186, ConfigMaps site+assets, Cloudflare tunnel achim.navonsimon.com, noindex. Private repo achim-anachnu-website."
+  },
+  {
+   "tag": "openclaw-ubuntu03-20261224",
+   "built": "2026-12-24 19:27",
+   "commit": "openclaw 2026.12.14 (2b74bd8)",
+   "subject": "OpenClaw moved from the Mac to always-on Kubernetes on ubuntu03",
+   "project": "openclaw",
+   "url": "https://openclaw.tail32418c.ts.net/",
+   "deployed": [
+    "openclaw",
+    "https://openclaw.tail32418c.ts.net/"
+   ],
+   "name": "openclaw · 2026-12-24 ubuntu03 server",
+   "notes": "OpenClaw 2026.12.14 gateway + agent-bus bridge in namespace openclaw on ubuntu03 (image openclaw/openclaw:2026.12.14, PVCs openclaw-home 5Gi and openclaw-data 2Gi). State copied with the sqlite backup API: config, 9 agents, memory, workspaces, newsletter Gmail MCP; paths rewritten for HOME=/home/node and /data; gateway.bind=lan, trustedProxies 10.244.0.0/16 for the tailnet proxy. Mac gateway LaunchAgent disabled (plists moved to ~/Library/LaunchAgents/disabled.openclaw/); CRM bridges on the Mac set OPENCLAW_GATEWAY_URL/TOKEN to wss://openclaw.tail32418c.ts.net (Mac CLI device paired). agent-bus identity mac-openclaw is now answered by the server bridge; round trip verified. security-approvals MCP stays Mac-only (needs local psql database). Repo ~/Developer/openclaw-server.",
+   "meta": {
+    "files": 5,
+    "ins": 430,
+    "del": 25,
+    "author": "Simon"
+   }
+  },
+  {
+   "tag": "tailnet-services-20261224",
+   "built": "2026-12-24 19:27",
+   "commit": "tailscale 1.106.6 + tailnet-edge",
+   "subject": "Tailnet subdomains via Tailscale Services: n8n, openclaw, postiz on *.tail32418c.ts.net",
+   "project": "tailnet-services",
+   "url": "https://n8n.tail32418c.ts.net/",
+   "deployed": [
+    "tailnet-edge",
+    "https://n8n.tail32418c.ts.net/",
+    "https://openclaw.tail32418c.ts.net/",
+    "https://postiz.tail32418c.ts.net/"
+   ],
+   "name": "tailnet-services · 2026-12-24 tailnet subdomains",
+   "notes": "Tailscale Services svc:n8n, svc:openclaw and svc:postiz advertised by tagged host tailnet-edge (tag:pil) in namespace tailnet-edge on ubuntu03: userspace tailscale v1.106.6, ConfigMap tailnet-services route table, TLS via Tailscale. Stable URLs https://n8n.tail32418c.ts.net/, https://openclaw.tail32418c.ts.net/, https://postiz.tail32418c.ts.net/ reachable only on the tailnet. Helper ~/Developer/tailnet-services/add_service.py <name> <cluster-url> creates the Service, approves the host, updates routes, restarts and verifies. n8n env updated to N8N_HOST=n8n.tail32418c.ts.net, N8N_PROTOCOL=https, N8N_WEBHOOK_URL=https://n8n.tail32418c.ts.net/. Deploy skills now require a tailnet subdomain for every tailnet deployment.",
+   "meta": {
+    "files": 5,
+    "ins": 300,
+    "del": 12,
+    "author": "Simon"
+   }
   }
  ],
  "quips": [
