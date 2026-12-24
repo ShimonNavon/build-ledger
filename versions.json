@@ -3139,6 +3139,33 @@
    ],
    "name": "land-agent · 2026-12-24 Scout",
    "notes": "New agent on cluster: namespace land-agent (NodePort 30187, PVC land-agent-data 1Gi, python:3.12-slim, ConfigMaps), tailnet subdomain https://land-agent.tail32418c.ts.net/. Every 6h it reads land.com search pages through the Mac browser relay (land-watch relay extended for public search pages), screens new listings against criteria ($500-$12,000, 0.5-5 acres, any state; editable), pre-scores value/terms/features/flags, profiles the top 3 new matches via Land Watch /api/profiles with concept=false (free), computes a final score, queues a digest email, and posts one Agent Link line to fedora-simon. The Mac LaunchAgent com.simon.land-agent-mail polls the outbox and sends via visual-email (welcome + first digest delivered). LLM digest polish via OpenRouter anthropic/claude-sonnet-5.5, $0.03/call estimate, $5/month cap, deterministic fallback. Monitor page shows ranked shortlist, score breakdowns, Land Watch checks, criteria editor, saved searches, runs, email log and spend; API, CLI and MCP (land-agent in registry) live. First run: 50 listings, 7 matches, 3 profiled (1.56 ac Deming NM $3,600 score 77; 1 ac Meadview AZ $8,000 score 71; 0.68 ac Hartsel CO $8,900 score 37). Nothing is sent to sellers."
+  },
+  {
+   "tag": "deal-scout-6081d3a",
+   "built": "2026-12-24 21:39",
+   "commit": "6081d3a 2026-12-24T21:37:43+02:00",
+   "subject": "Deal Scout: California car & ATV deal scanner with live comps, risk flags, dashboard, email digest and tailnet deployment",
+   "project": "deal-scout",
+   "url": "https://deal-scout.tail32418c.ts.net/",
+   "deployed": [
+    "deal-scout",
+    "https://deal-scout.tail32418c.ts.net/"
+   ],
+   "name": "deal-scout · 2026-12-24 Shortlist",
+   "notes": "New project on the home cluster: namespace deal-scout (NodePort 30221, PVC deal-scout-data 1Gi, python:3.12-slim, ConfigMaps), tailnet subdomain https://deal-scout.tail32418c.ts.net/. Watches saved keywords across 7 CA Craigslist regions through a new Mac LaunchAgent browser relay (com.simon.deal-scout-relay, 100.125.119.73:8778, Agent Desk Chrome). Scores every listing 0-100 vs the median asking price of comparable listings seen for that watch: value 55, mileage/hours 12, condition signals 8, freshness 6, minus risk flags (title-only accessory check; negation-aware). Grades Great ≥74, Good ≥60, Fair ≥46. Dashboard has Cars/ATVs tabs, watch chips, deal cards, listing drawer with breakdown/flags/comps/deep check/notes, and watches+settings editor. New qualifying deals (score ≥65, ≥12% under comps, clean) go to a visual-email digest via Mac LaunchAgent com.simon.deal-scout-mail and a note to mac-simon on Agent Link. API, CLI and /mcp live. First full scan: 49 pages, 5,490 seen, 2,937 stored and scored, 6 great, 516 good (deduped total 2,066), 12 new-deal alerts, digest email sent. Deep check verified. /bin/zsh/run, no paid APIs."
+  },
+  {
+   "tag": "pair-9085ce2",
+   "built": "2026-12-24 21:45",
+   "commit": "9085ce2 2026-12-24T21:41:00+02:00",
+   "subject": "Pair: Simon's co-programmer with his own computer (ubuntu04), playbook PAIR.md, pair CLI and every permission",
+   "project": "pair",
+   "url": "https://github.com/ShimonNavon/pair",
+   "deployed": [
+    "pair"
+   ],
+   "name": "pair · 2026-12-24 Co-pilot",
+   "notes": "New private project ShimonNavon/pair: OpenCode agent mac-pair lives on ubuntu04 in tmux session mac-pair with home /home/simon/pair (clone of the repo + gitignored work/ checkouts + notebook/ journal). PAIR.md encodes how Simon develops (brief first, smallest sensible change, repo style, deploy script, verify live, plain report, names not numbers, budget/secret/outward-action rules) and the permissions rule: every action allowed in opencode.jsonc (V1 permission map, default_agent pair), no approval prompts; only human-only steps (fingerprint/passkey/2FA, QR, his own sign-in) or protected outward/irreversible actions come to Simon. Mac CLI pair (status/say/task/log/open/wake/sleep), fleet viewer window on Mac, skills synced to ubuntu04 (broken Mac symlinks replaced). First journal pushed by Pair; permission rule confirmed live."
   }
  ],
  "quips": [
