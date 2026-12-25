@@ -2,6 +2,19 @@
   "prod": "f63a689",
   "versions": [
     {
+      "tag": "simon-atlas-live-20261225",
+      "built": "2026-12-25 13:45",
+      "commit": "2a5ec56",
+      "subject": "System Atlas live briefings, deep-linkable views and a phone-friendly panel",
+      "project": "simon",
+      "url": "http://ubuntu03:30138/#atlas",
+      "deployed": [
+        "simon"
+      ],
+      "name": "SIMON · 2026-12-25 System Atlas live briefings",
+      "notes": "3D System Atlas briefing cards now compute live values from /api/overview in all five views (nodes, workloads, namespaces, probed DBs, HA, root-disk %, TLS probes, firing alerts, MCP servers, health state) with survey-only facts marked Survey. Views are deep-linkable as /?atlas=<view>#atlas and survive reload; on screens <= 900px the briefing starts collapsed behind a Briefing pill and opens on a node tap. Source ~/Developer/review/web/atlas/atlas.js."
+    },
+    {
       "tag": "simon-atlas-3d-20261225",
       "built": "2026-12-25 11:25",
       "commit": "c90c568 + remount fix (0cdd68cf21cd)",
