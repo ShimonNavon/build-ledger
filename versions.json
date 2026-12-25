@@ -3206,6 +3206,20 @@
       ],
       "name": "deal-scout · 2026-12-24 Personality",
       "notes": "Personality-first release: starter watches replaced once via SEED_VERSION=2 with Mazda Miata, VW GTI, Datsun classics, Jeep Cherokee, Dodge Challenger, Crown Victoria, Yamaha Banshee, Honda ATC 3-wheeler, Polaris RZR and Can-Am Maverick. New scoring: value 55 + mileage/hours 10 + signals 7 (motivated bonus) + freshness 6 + personality/character 12 (manual, vintage/classic, open top, performance, off-road, two-stroke/3-wheeler, patina/restored, iconic) − risk penalty. Added: price history + price-drop badges/alerts/re-alerts, motivated-seller cues, Diamonds in the rough view (project/damaged/too-cheap by gap vs clean comps), alias matching (Crown Vic/P71, MX-5, Challenger, Cherokee, etc.), and GovDeals California public auctions via the Mac relay (Miata RF 6MT, Challenger R/T Plus, Jeep, Crown Vic lots found; current bid vs CL comps; bids excluded from comps). First personality scan: 70 CL pages + 5 GovDeals searches, 710 listings scored, 2 great / 123 good deals, 59 Diamonds, 6 motivated, 6 auction lots; digest email sent. Deep check verified. $0/run."
+    },
+    {
+      "tag": "24ceba0",
+      "built": "2026-12-25 13:26",
+      "commit": "24ceba0 2026-12-25T13:25:34+02:00",
+      "subject": "Land Watch adds a 3D terrain view to every property page",
+      "project": "land-watch",
+      "url": "http://ubuntu03:30182/",
+      "deployed": [
+        "land-watch",
+        "http://ubuntu03:30182/"
+      ],
+      "name": "land-watch · 2026-12-25 Walk the slope",
+      "notes": "Every property page now has an interactive MapLibre 3D terrain viewer: AWS terrarium elevation tiles proxied same-origin at /api/dem/{z}/{x}/{y}.png (cached on the PVC), draped with Esri satellite imagery, satellite/terrain modes, exaggeration slider, 2D/3D toggle, reset and fullscreen. Dashed amber outline is an illustrative one-acre footprint around the listing coordinates, clearly labelled not a survey. Zero new Python deps. Verified live on listing 28326896."
     }
   ],
   "quips": [
