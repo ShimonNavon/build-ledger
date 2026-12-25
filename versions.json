@@ -2,6 +2,19 @@
   "prod": "f63a689",
   "versions": [
     {
+      "tag": "simon-atlas-threejs-20261225",
+      "built": "2026-12-25 14:05",
+      "commit": "c833936",
+      "subject": "System Atlas 3D goes Three.js: lit solid model of the estate with bloom",
+      "project": "simon",
+      "url": "http://ubuntu03:30138/#atlas",
+      "deployed": [
+        "simon"
+      ],
+      "name": "SIMON · 2026-12-25 System Atlas 3D (Three.js)",
+      "notes": "3D atlas renderer rewritten on vendored three.js r128 + UnrealBloomPass (ConfigMap review-atlas-vendor, /atlas/vendor/three.min.js + bloom.js). Lit solid geometry per stratum: edge catwalk with gateway monoliths, geodesic cluster core with spinning rings, four hex node towers with glowing bands + disk-usage arcs, stacked database cylinders by engine, machine crystal beacons, agent-fabric solids, backup discs; fog, additive tube links, glow packets, polar scanning floor grid, selection/hover rings. Live colours/dimming/pulse from /api/overview every frame; search, labels, deep links, mobile panel and the five Archify plates unchanged."
+    },
+    {
       "tag": "simon-atlas-live-20261225",
       "built": "2026-12-25 13:45",
       "commit": "2a5ec56",
