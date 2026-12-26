@@ -10,8 +10,9 @@ python3 build.py
   python3 - <<'PY'
 import json, pathlib
 page = pathlib.Path('dist/index.html').read_text()
+versions = pathlib.Path('versions.json').read_text()
 print(json.dumps({'apiVersion': 'v1', 'kind': 'ConfigMap',
                   'metadata': {'name': 'site', 'namespace': 'build-ledger'},
-                  'data': {'index.html': page}}, ensure_ascii=False))
+                  'data': {'index.html': page, 'versions.json': versions}}, ensure_ascii=False))
 PY
 } | ssh ubuntu03 'kubectl apply --server-side --force-conflicts -f - && kubectl -n build-ledger rollout restart deploy/web && kubectl -n build-ledger rollout status deploy/web --timeout=120s'
