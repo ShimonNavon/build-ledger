@@ -3271,6 +3271,19 @@
    ],
    "name": "SIMON · 2026-12-26 Finance analytics",
    "notes": "reviewd v2.5.0. New finance block in /api/overview + finance MCP tool derived from Stripe invoices, CRM deals, AWS bill and OpenRouter; Finance page (was Money) with 6 KPI tiles, 6-month revenue bars, receivables aging, pipeline by stage, spend and credit, top customers and overdue-first open invoice list linking to Stripe; Finance Home card replaces cloud-spend-only; sidebar badge shows overdue invoices; details tab keeps AWS/OpenRouter cards. Also shows page subtitles. Source ~/Developer/review."
+  },
+  {
+   "tag": "simon-finance-20261226b",
+   "built": "2026-12-26 14:39",
+   "commit": "e40cd48",
+   "subject": "SIMON polish: finance signals, 12-month revenue, invoice filters, Home briefing and finance hero",
+   "project": "simon",
+   "url": "http://ubuntu03:30138/#money",
+   "deployed": [
+    "simon"
+   ],
+   "name": "SIMON · 2026-12-26 Finance insights + Home hero",
+   "notes": "reviewd v2.6.0 (reviewd-code-ad2a389c0922). Finance page adds four plain-language signals (overdue concentration, MoM revenue, net after cloud spend, top-customer share), 6M/12M revenue toggle with average/best month, aging bar, largest open deals, recent payments with receipts, and an open-invoice table with copyable numbers, due dates, overdue days and All/Overdue/Not due filters. Includes mac-chatgpt's live Home briefing (Needs attention + Today + goal next step), Simon branding, CFO Advisor / Financial Analyst sidebar shortcuts, and a full-width Finance hero with 5 stat tiles on Home; clean Fleet+Commits row and 4-column mini tile grid. Fixed deploy smoke test to expect <title>Simon</title>."
   }
  ],
  "quips": [
