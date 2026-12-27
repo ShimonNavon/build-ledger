@@ -2,6 +2,20 @@
  "prod": "f63a689",
  "versions": [
   {
+   "tag": "mz-brand-6aa10b0",
+   "built": "2026-12-27 15:22",
+   "commit": "6aa10b0 Brand: motyzaid.co.il navy/blue theme, office logo, Alef Hebrew and Raleway",
+   "subject": "Moty Zaid apps wear the office brand (motyzaid.co.il): navy #1b1d2a header with the office logo, blue #1d76e4 links and actions, grey-blue paper, Alef Hebrew headings with Raleway body, logo-coloured favicon, chatbot widget repainted to match.",
+   "project": "moti-zayed-office",
+   "url": "https://mz-office.navonsimon.com/",
+   "deployed": [
+    "moti-zayed-office",
+    "mz-demo"
+   ],
+   "name": "מוטי זייד · 2026-12-27 office brand",
+   "notes": "Applied to both the office app (mz-office.navonsimon.com) and the demo (demo-assessments.navonsimon.com; demo keeps its neutral name and mark tile). Header and login show static/logo.svg from motyzaid.co.il over a navy band; palette, typography, buttons, cards, tabs and the עוזר המשרד widget follow the site. Verified live login renders the logo and both apps serve the new CSS and logo; demo needed a web rollout restart after its ephemeral db came up."
+  },
+  {
    "tag": "pil-matching-mvp-20261227",
    "built": "2026-12-27 15:08",
    "commit": "3c31dbf 2026-12-27 15:10 +0200 README: verified live state, El Al results, PDF/OCR and atomic swap checks",
