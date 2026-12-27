@@ -4,7 +4,7 @@
   {
    "tag": "pil-matching-mvp-20261227",
    "built": "2026-12-27 15:08",
-   "commit": "0e6277f 2026-12-27 15:06 +0200 PDF OCR: line grouping tolerance from median word height",
+   "commit": "3c31dbf 2026-12-27 15:10 +0200 README: verified live state, El Al results, PDF/OCR and atomic swap checks",
    "subject": "PIL music matching system MVP live on pil-01: Hebrew RTL screens for catalogue upload + full index rebuild and atomic swap, Excel/PDF matching engine per Nir Bouskila's spec and Checkpoint A, result xlsx preserving the input, summary report, history/rerun, Tailscale-only front door.",
    "project": "pil-matching",
    "url": "https://pil-matching.taild0c3c3.ts.net/",
