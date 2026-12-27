@@ -2,6 +2,19 @@
  "prod": "f63a689",
  "versions": [
   {
+   "tag": "pil-matching-mvp-20261227",
+   "built": "2026-12-27 15:08",
+   "commit": "0e6277f 2026-12-27 15:06 +0200 PDF OCR: line grouping tolerance from median word height",
+   "subject": "PIL music matching system MVP live on pil-01: Hebrew RTL screens for catalogue upload + full index rebuild and atomic swap, Excel/PDF matching engine per Nir Bouskila's spec and Checkpoint A, result xlsx preserving the input, summary report, history/rerun, Tailscale-only front door.",
+   "project": "pil-matching",
+   "url": "https://pil-matching.taild0c3c3.ts.net/",
+   "deployed": [
+    "pil-matching"
+   ],
+   "name": "PIL Matching · 2026-12-27 MVP live on pil-01",
+   "notes": "Repo pil-org-il/pil-matching (private). CI (pytest 47 tests + compose check) and self-hosted build.yml on pil-01 pass; app loopback 127.0.0.1:8082 + Tailscale Serve sidecar https://pil-matching.taild0c3c3.ts.net, PostgreSQL database pil_matching on pil-db over pgnet, volume pil-matching-data at /data. Active catalogue: pil-catalogue-03.12.2026.xlsx (391,067 rows, index c1-0f5812d4). Verified live on El Al 2023 (7,560 rows): 3,112 with IDs (2,499 single, 613 multiple), 4,448 without, hit rate 41.16%; row 485 'גיבור של אמא - לא נמצא' / משה פרץ -> 110280, note lists ringtone 118088 + duet with אליאור זנדני (ערוץ 24) 345992 as לעיון בלבד; שמע ישראל / שרית חדד -> 40477 + clip 94550 in הערת קליפים. PDF text and scanned-PDF OCR runs verified, original file hash unchanged. Repo runner group pil-prod updated to include the new repo."
+  },
+  {
    "tag": "server-apps-20261226",
    "built": "2026-12-26 13:03",
    "commit": "-",

@@ -1,6 +1,36 @@
 {
  "projects": [
   {
+   "slug": "pil-matching",
+   "name": "PIL Matching · מערכת התאמת יצירות והקלטות",
+   "ledgerName": "PIL Matching",
+   "blurb": "Hebrew RTL web app for the PIL music team: reference catalogue upload and full index rebuild, Excel/PDF (incl. scanned OCR) airplay-report matching, result xlsx preserving the original workbook, per-run summary report and searchable history. Live on pil-01 behind Tailscale with the 03.12.2026 catalogue active.",
+   "category": "projects",
+   "status": "live",
+   "emoji": "🎵",
+   "tags": [
+    "Hebrew RTL",
+    "Music matching",
+    "PostgreSQL",
+    "Excel + PDF/OCR",
+    "Tailscale",
+    "Python"
+   ],
+   "links": [
+    {
+     "label": "Open (tailnet)",
+     "url": "https://pil-matching.taild0c3c3.ts.net/"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/pil-org-il/pil-matching"
+    }
+   ],
+   "note": "Tailscale only · PIL catalogue 03.12.2026 active",
+   "year": 2026,
+   "repo": "pil-matching"
+  },
+  {
     "slug": "roomscan",
     "name": "Room Scan",
     "ledgerName": "Room Scan",
