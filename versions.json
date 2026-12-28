@@ -2,6 +2,19 @@
   "prod": "f63a689",
   "versions": [
     {
+      "tag": "nuriel-shop-20261228b",
+      "built": "2026-12-28 15:14",
+      "commit": "8aea463 Add Higgsfield-generated נור orb mascot: chat avatar, welcome art, and social og:image",
+      "subject": "Nuriel Computers storefront polish: Higgsfield-generated glowing נור orb art as chat header avatar and welcome illustration, plus a 1200x630 social share image (og:image) with the logo and Hebrew headline.",
+      "project": "nuriel-shop",
+      "url": "https://nuriel.navonsimon.com/",
+      "deployed": [
+        "nuriel-shop"
+      ],
+      "name": "נוריאל מחשבים · 2026-12-28 נוּר orb polish",
+      "notes": "Added web/nur-orb.png (Higgsfield Z Image glowing orb, cool-graded and cropped) used as the נור agent avatar in the chat header and a floating welcome orb above the greeting (removed once the user chats), plus web/og.jpg (1200x630) and Open Graph/Twitter meta tags. Deployed via SKIP_SCRAPE=1 ./deploy/deploy.sh and verified live at https://nuriel.navonsimon.com/ (desktop + mobile screenshots; nur-orb.png and og.jpg return 200)."
+    },
+    {
       "tag": "nuriel-shop-20261228",
       "built": "2026-12-28 15:05",
       "commit": "78a9cde Allow Cloudflare Insights beacon in CSP",
