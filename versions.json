@@ -2,6 +2,19 @@
   "prod": "f63a689",
   "versions": [
     {
+      "tag": "nuriel-shop-20261228c",
+      "built": "2026-12-28 15:59",
+      "commit": "fd9c9a4 UI refresh: Heebo + JetBrains Mono, refined surfaces, filter bar with counts, mobile nav, sectioned how-it-works, brand dedupe, discount guard",
+      "subject": "Nuriel Computers storefront UI refresh: new Heebo + JetBrains Mono type, glass topbar with scroll progress, unified hero stat strip, wrapped chat starters, iconized how-it-works, sticky filter toolbar with counts, refined product cards and badges, MCP tool grid, mobile nav row.",
+      "project": "nuriel-shop",
+      "url": "https://nuriel.navonsimon.com/",
+      "deployed": [
+        "nuriel-shop"
+      ],
+      "name": "נוריאל מחשבים · 2026-12-28 UI refresh",
+      "notes": "Full CSS rewrite of web/style.css plus index.html/app.js tweaks: Heebo display + JetBrains Mono accents, blueprint grid backdrop, hero entrance motion, sticky catalog filter bar with per-filter counts and aria-pressed, mobile nav strip, deduped brand line, discount badge only >=3%, MCP tools 2-col grid, fixed mobile MCP overflow with min-width:0, scroll progress line. Deployed SKIP_SCRAPE=1; verified live desktop + mobile (no overflow, no console errors)."
+    },
+    {
       "tag": "nuriel-shop-20261228b",
       "built": "2026-12-28 15:14",
       "commit": "8aea463 Add Higgsfield-generated נור orb mascot: chat avatar, welcome art, and social og:image",
