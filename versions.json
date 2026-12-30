@@ -2,6 +2,25 @@
  "prod": "f63a689",
  "versions": [
   {
+   "tag": "pil-matching-search-clip-4e48ee6",
+   "built": "2026-12-30 19:10",
+   "commit": "4e48ee6 Search: exact titles beat phonetic artist guesses; clip tag only for clip words and clips-only albums",
+   "subject": "פי״ל מאצ׳ינג: חיפוש חכם מחזיר קודם שירים שכותרתם זהה במדויק (״אז מה״, ״דם לא טוב״) במקום ניחוש מבצע פונטי, ותג ״קליפ״ מוצמד רק למילה קליפ/קליפים או לאלבום שכולו קליפים — לא לאקליפטוס/קליפורניה/קליפת בננה ולא לשיר שיושב גם על אלבום רגיל וגם על דיסק קליפים.",
+   "project": "pil-matching",
+   "url": "https://pil-matching.taild0c3c3.ts.net/",
+   "deployed": [
+    "pil-matching"
+   ],
+   "name": "PIL Matching · 2026-12-30 exact-title search + clip tag fix",
+   "notes": "Commit 4e48ee6 deployed via build 52797873790 (pil-01, health-gated). Search parser: a multi-word exact title is no longer split by a phonetic artist guess (אז מה no longer parsed as artist נו אז מה; דם לא טוב no longer parsed as title דם + artist לא טוב). Clip tag: word-boundary regex so אקליפטוס/קליפורניה/קליפה/קליפסו/אפוקליפסה/קליפת are not clips; album-derived clip only when every album entry is a clips release (50227 אז מה / מרגלית צנעני no longer tagged קליפ). Active index rebuilt in place from the same source xlsx (391,067 rows, index c1-0f5812d4): clip-tagged records 767 -> 572. Tests 161 passed, 19 skipped. Verified live: מקט 50227 tags []; אז מה -> 57 exact-title cards (50227 #10); דם לא טוב -> כוורת, נו אז מה, להקת נו אז מה? first; Checkpoint A unchanged (40477 + 94550 clip).",
+   "meta": {
+    "files": 4,
+    "ins": 63,
+    "del": 6,
+    "author": "opencode"
+   }
+  },
+  {
    "tag": "pil-matching-loading-f5d3f49",
    "built": "2026-12-30 13:27",
    "commit": "f5d3f49 Load page libraries on demand after first paint, shrink Tabler Icons subset, add elephant loading states and a repeatable speed audit (with d410ec5)",
