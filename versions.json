@@ -3554,6 +3554,26 @@
     "del": 0,
     "author": "Simon"
    }
+  },
+  {
+   "tag": "pil-ceo-portal-nir-20261230",
+   "built": "2026-12-30 12:30",
+   "commit": "fd2bcb9 PIL CEO Portal for Nir: rename hostname + legacy redirect",
+   "subject": "PIL CEO Portal for Nir: renamed to pil-ceo-portal-nir.navonsimon.com with פורטל המנכ״ל branding; old pil-dashboard host redirects",
+   "project": "pil-ceo-portal-nir",
+   "url": "https://pil-ceo-portal-nir.navonsimon.com/",
+   "deployed": [
+    "pil-dashboard",
+    "https://pil-ceo-portal-nir.navonsimon.com/"
+   ],
+   "name": "pil-ceo-portal-nir · 2026-12-30 פורטל המנכ״ל של פי״ל",
+   "notes": "Renamed public host from pil-dashboard.navonsimon.com to pil-ceo-portal-nir.navonsimon.com; Cloudflare tunnel route + proxied CNAME added, old host kept with nginx 301 preserving path/query. UI branding changed from מרכז הבקרה to פורטל המנכ״ל; PIL client profile links updated to version 4. Full deploy green including tailnet skip fix; 16 tests pass, live pages verified.",
+   "meta": {
+    "files": 12,
+    "ins": 67,
+    "del": 39,
+    "author": "Simon"
+   }
   }
  ],
  "quips": [
