@@ -3515,6 +3515,26 @@
    ],
    "name": "SIMON — Floating projects and the snake · 2026-12-30",
    "notes": "Bundle app-6HEKH7TX.js, code reviewd-code-9f3aa8afd27c. Floating chips in the sky right of the towers (5 + snake chip; first afloat chip in the top bar), 3D serpent built from instanced spheres on an ellipse round the islands with a sculpted head, moods gone/asleep/awake/hungry/circling, metres tag and name labels. #projects sheet: start card (Pick it up copies a brief.py resume prompt; It's finished; Let it go), undo, Since Monday, Shortest in 30 days, 30-day length line, lists, rules. Marks in Postgres project_marks via POST /api/projects/mark (Bearer token). Mac collector block projects (5 min) -> projects fact (110 rows); projectsdata.build joins fact + missions + marks -> overview.snake; /mission/<slug> auto page. 152 tests pass (1 skipped). Live: 101 m hungry, 20 afloat, 15 in the snake, +14 m/week. Collector's projects details fact: review-facts."
+  },
+  {
+   "tag": "pil-dashboard-20261230",
+   "built": "2026-12-30 12:04",
+   "commit": "569267c PIL Dashboard: work history, credit usage and project tracker",
+   "subject": "PIL Dashboard: מרכז הבקרה של פי״ל — היסטוריית עבודה, קרדיטים ומעקב פרויקטים",
+   "project": "pil-dashboard",
+   "url": "https://pil-dashboard.navonsimon.com/",
+   "deployed": [
+    "pil-dashboard",
+    "https://pil-dashboard.tail32418c.ts.net/"
+   ],
+   "name": "pil-dashboard · 2026-12-30 מרכז הבקרה של פי״ל",
+   "notes": "New private repo ShimonNavon/pil-dashboard (commit 569267c, CI green): stdlib Python app, ConfigMap app + data JSON, NodePort 30229, edge nginx on ubuntu01 + Cloudflare tunnel route/pil-dashboard.navonsimon.com, Tailscale Service pil-dashboard.tail32418c.ts.net. Pages: / overview, /history 21 work entries, /credits AWS PIL credit $59 (as of 24/12) + documented AI cost ledger $0.907, /projects 9 workstreams. Single PIL office password gate (copied from pil-matching-gate secret, 30-day cookie, ?k= supported). CLI tools/manage.py add-work/add-credit/links/validate. Client profile pil links updated. Verified live public + tailnet, curl gate and Playwright desktop/mobile, JS errors 0, 16 tests pass.",
+   "meta": {
+    "files": 18,
+    "ins": 2162,
+    "del": 0,
+    "author": "Simon"
+   }
   }
  ],
  "quips": [
