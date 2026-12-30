@@ -2,6 +2,25 @@
  "prod": "f63a689",
  "versions": [
   {
+   "tag": "pil-matching-uikit-350e58c",
+   "built": "2026-12-30 12:19",
+   "commit": "350e58c Wire selected UI libraries into the app: Tabler look/icons, FilePond, Uppy, Jspreadsheet, AG Grid, Tabulator, Grid.js, Chart.js/ECharts/uPlot/TUI, SweetAlert2, Driver.js, Toastify",
+   "subject": "פי״ל מאצ׳ינג: כל הספריות שסומנו בלוח GitHub חוברו לאפליקציה — מראה Tabler ואייקונים, העלאות FilePond/Uppy, גיליון Jspreadsheet לעריכת OCR, AG Grid לעיון במאגר, Tabulator בתור האימות, Grid.js בהיסטוריה, ארבע ספריות גרפים בתובנות ובדשבורד, SweetAlert2, Driver.js ו-Toastify.",
+   "project": "pil-matching",
+   "url": "https://pil-matching.taild0c3c3.ts.net/",
+   "deployed": [
+    "pil-matching"
+   ],
+   "name": "PIL Matching · 2026-12-30 UI kit (Tabler, FilePond, Tabulator, AG Grid, charts)",
+   "notes": "Repo pil-org-il/pil-matching commit 350e58c pushed to main; ci.yml + build.yml on pil-01 success (image built, health-gated, rolled out). Live verified: /healthz ok db:true, active catalogue unchanged c1-0f5812d4 (391,067 rows), /catalogue 200 with AG Grid + Uppy, /api/catalogue/records?q=גיבור של אמא 200 in 0.84s, static app.js serves new wiring. Implemented: Tabler patterns (no Bootstrap) + Tabler Icons + self-hosted Heebo visual refresh; FilePond drag/drop upload with progress on /match; Jspreadsheet CE editable OCR preview (low-confidence amber, edited orange outline, reset); Uppy Dashboard catalogue upload; AG Grid catalogue browser via new GET /api/catalogue/records; Tabulator workbench (frozen header, sort, resize, grouping, CSV, row panel); Grid.js history runs table; Chart.js/ECharts/TOAST UI Chart on /insights; uPlot dashboard trend; SweetAlert2 RTL confirms; Driver.js guided tour; Toastify notifications. Tests: 170 passed, 3 skipped (incl. new tests/test_ui_kit.py); Playwright local end-to-end check (Uppy upload, FilePond PDF -> Jspreadsheet edit -> SweetAlert confirm, Tabulator panel/CSV, Grid.js, charts, tour, toasts) with zero console errors.",
+   "meta": {
+    "files": 7,
+    "ins": 1478,
+    "del": 123,
+    "author": "opencode"
+   }
+  },
+  {
    "tag": "mz-brand-ai-bb15a3c",
    "built": "2026-12-30 10:22",
    "commit": "bb15a3c Brand: AI sparkle avatar, brand palette on both widgets, real brand fonts",
