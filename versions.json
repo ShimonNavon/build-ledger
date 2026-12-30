@@ -3502,6 +3502,19 @@
    ],
    "name": "Client Gateway · 2026-12-30 Gateway live on k8s",
    "notes": "new-api v1.0.0-rc.53 (fork of QuantumNous/new-api) + Postgres 16 + Redis 7 in namespace client-gateway (NodePort 30190, tailnet https://ubuntu03.tail32418c.ts.net:8451). OpenRouter channel with a 15-model shortlist (provisional 20% markup prices until M3), virtual keys fleet-test/admin-test, nightly pg_dump CronJob with host copy, smoke test + bootstrap idempotent. Source ~/Developer/client-gateway."
+  },
+  {
+   "tag": "simon-project-snake-20261230",
+   "built": "2026-12-30 11:06",
+   "commit": "dcfd32f + floating projects and the snake (projectsdata.py, reviewd.py, tools/collect_mac.py, web/app/src/snake.js, city.js, main.jsx, styles.css, mission.html, deploy/deploy.sh, tests/test_projects.py; uncommitted)",
+   "subject": "SIMON homepage: active projects float as chips in the sky; unfinished quiet projects become a 3D sea serpent in the bay, longer the longer they are ignored (2 m + 1 m per quiet week, max 14 m), with a projects sheet and Pick it up / It's finished / Let it go marks.",
+   "project": "review",
+   "url": "https://simon.tail32418c.ts.net/",
+   "deployed": [
+    "simon"
+   ],
+   "name": "SIMON — Floating projects and the snake · 2026-12-30",
+   "notes": "Bundle app-6HEKH7TX.js, code reviewd-code-9f3aa8afd27c. Floating chips in the sky right of the towers (5 + snake chip; first afloat chip in the top bar), 3D serpent built from instanced spheres on an ellipse round the islands with a sculpted head, moods gone/asleep/awake/hungry/circling, metres tag and name labels. #projects sheet: start card (Pick it up copies a brief.py resume prompt; It's finished; Let it go), undo, Since Monday, Shortest in 30 days, 30-day length line, lists, rules. Marks in Postgres project_marks via POST /api/projects/mark (Bearer token). Mac collector block projects (5 min) -> projects fact (110 rows); projectsdata.build joins fact + missions + marks -> overview.snake; /mission/<slug> auto page. 152 tests pass (1 skipped). Live: 101 m hungry, 20 afloat, 15 in the snake, +14 m/week. Collector's projects details fact: review-facts."
   }
  ],
  "quips": [
