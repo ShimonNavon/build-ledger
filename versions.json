@@ -2,6 +2,26 @@
  "prod": "f63a689",
  "versions": [
   {
+   "tag": "mz-contact-5cbe32e",
+   "built": "2026-12-30 09:34",
+   "commit": "5cbe32e Contact: שאלה? כתבו לסיימון — email, WhatsApp or call from every page (+ restore email after Cloudflare obfuscation; demo db-before-web restart)",
+   "subject": "Every screen now has שאלה? כתבו לסיימון: a small dialog that sends the question by mail or WhatsApp with the page, project and URL already filled in, or calls Simon; the login page and assistant widget footer lead to it too.",
+   "project": "moti-zayed-office",
+   "url": "https://mz-office.navonsimon.com/",
+   "deployed": [
+    "moti-zayed-office",
+    "mz-demo"
+   ],
+   "name": "מוטי זייד · 2026-12-30 ask Simon from the app",
+   "notes": "app/brand.py adds CONTACT_NAME/EMAIL/PHONE/WHATSAPP (defaults סיימון · navonsimon1@gmail.com · 054-9876094 · 972549876094; empty hides a channel). views.py: topbar 'שאלה? כתבו לסיימון' link, contact <dialog> (mail/WhatsApp/call/copy address), login-page line, hidden in print. app.js builds the mailto/wa links live with the question + page + project + URL + actor, copy toast; restores the address/links that Cloudflare email obfuscation rewrote on the live sites. agent_kit/agent/widget: footer 'לא מצאתם תשובה? כתבו לסיימון · וואטסאפ', last assistant question prefilled. No server round-trip, no SMTP, no new endpoint. deploy.sh demo restarts db first and waits, then web (fixes the demo 500 race seen on the previous deploy). tests/test_contact.py 6 new tests; full suite 174 pass. Verified live: prod login dialog + demo dialog/widget at 1440 and 390.",
+   "meta": {
+    "files": 12,
+    "ins": 447,
+    "del": 5,
+    "author": "Simon"
+   }
+  },
+  {
    "tag": "simon-servers-place-20261229",
    "built": "2026-12-29 08:00",
    "commit": "87ac9d8 + #servers pressure (web/app, serverspage.py; uncommitted)",
