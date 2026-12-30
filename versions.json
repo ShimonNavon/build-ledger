@@ -2,6 +2,26 @@
  "prod": "f63a689",
  "versions": [
   {
+   "tag": "mz-brand-ai-bb15a3c",
+   "built": "2026-12-30 10:22",
+   "commit": "bb15a3c Brand: AI sparkle avatar, brand palette on both widgets, real brand fonts",
+   "subject": "The AI bubble drops agent-kit's elephant mascot for an AI sparkles mark, the demo guide gets the same light brand palette as the office assistant, and the brand fonts finally load: CSP allows Google Fonts and the dead Alef Hebrew early-access import is replaced by the loadable Alef family.",
+   "project": "moti-zayed-office",
+   "url": "https://mz-office.navonsimon.com/",
+   "deployed": [
+    "moti-zayed-office",
+    "mz-demo"
+   ],
+   "name": "מוטי זייד · 2026-12-30 AI bubble + brand fonts",
+   "notes": "app/agent.py adds AI_AVATAR_SVG (three sparkles) and passes avatar_svg + palette to both widgets (office עוזר המשרד and demo מדריך הדגמה), so the elephant (agent_kit default) is gone and the demo panel is light brand blue like the office one. server.py CSP: style-src adds https://fonts.googleapis.com, font-src adds https://fonts.gstatic.com. app.css: one Google Fonts import for Alef 400/700 + Raleway + Noto Serif, stacks use Alef (the earlyaccess alefhebrew woff2s fail CORS). tests/test_contact.py +2 (avatar sparkles not elephant, loadable font families); full suite 180 pass. Verified live: prod login loads Alef 400/700 + Raleway with CSP clean, demo bubble gradient #1d76e4→#1558ad, light widget surface, sparkles avatar, fonts loaded. Also deployed 6426088 (dashboard פעולות אחרונות) which was on main.",
+   "meta": {
+    "files": 4,
+    "ins": 45,
+    "del": 7,
+    "author": "Simon"
+   }
+  },
+  {
    "tag": "mz-last-actions-6426088",
    "built": "2026-12-30 10:20",
    "commit": "6426088 Dashboard: פעולות אחרונות — the last actions across every client",
