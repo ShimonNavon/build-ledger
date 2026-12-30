@@ -31,31 +31,31 @@
    "repo": "pil-matching"
   },
   {
-    "slug": "roomscan",
-    "name": "Room Scan",
-    "ledgerName": "Room Scan",
-    "blurb": "An interactive tour of an iPhone LiDAR room scan with original photo viewpoints.",
-    "category": "projects",
-    "status": "live",
-    "emoji": "🏠",
-    "tags": [
-      "Three.js",
-      "LiDAR",
-      "Kubernetes"
-    ],
-    "links": [
-      {
-        "label": "Open",
-        "url": "https://roomscan.navonsimon.com/"
-      },
-      {
-        "label": "GitHub",
-        "url": "https://github.com/ShimonNavon/roomscan"
-      }
-    ],
-    "note": "Private projects login",
-    "year": 2026,
-    "repo": "roomscan"
+   "slug": "roomscan",
+   "name": "Room Scan",
+   "ledgerName": "Room Scan",
+   "blurb": "An interactive tour of an iPhone LiDAR room scan with original photo viewpoints.",
+   "category": "projects",
+   "status": "live",
+   "emoji": "🏠",
+   "tags": [
+    "Three.js",
+    "LiDAR",
+    "Kubernetes"
+   ],
+   "links": [
+    {
+     "label": "Open",
+     "url": "https://roomscan.navonsimon.com/"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/ShimonNavon/roomscan"
+    }
+   ],
+   "note": "Private projects login",
+   "year": 2026,
+   "repo": "roomscan"
   },
   {
    "slug": "moti-zayed-office",
@@ -1834,6 +1834,12 @@
    ],
    "note": "Public · generated from a public-facts layer",
    "year": 2026
+  },
+  {
+   "slug": "client-gateway",
+   "name": "Client Gateway",
+   "ledgerName": "Client Gateway",
+   "blurb": "OpenRouter for Simon's clients: multi-tenant AI gateway (QuantumNous/new-api on k8s), prepaid credits with a margin, Hebrew/RTL + automatic language selection, daily price tracking."
   }
  ]
 }

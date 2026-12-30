@@ -2,6 +2,26 @@
  "prod": "f63a689",
  "versions": [
   {
+   "tag": "mz-last-actions-6426088",
+   "built": "2026-12-30 10:20",
+   "commit": "6426088 Dashboard: פעולות אחרונות — the last actions across every client",
+   "subject": "The clients page now shows פעולות אחרונות — the last 15 actions across every client (time, client link, action, detail, who) so the office can see at a glance what happened last and when.",
+   "project": "moti-zayed-office",
+   "url": "https://mz-office.navonsimon.com/",
+   "deployed": [
+    "moti-zayed-office",
+    "mz-demo"
+   ],
+   "name": "מוטי זייד · 2026-12-30 last actions on the dashboard",
+   "notes": "app/server.py recent_events(): latest 15 events across all projects LEFT JOIN project name. views.py: dashboard פעולות אחרונות card with time, client link, action, detail and actor; local_time() renders UTC ISO as Asia/Jerusalem dd/mm/yyyy hh:mm (zoneinfo, fallback +02:00) and the project overview's פעילות אחרונה now uses Israel time too. static/app.css recent-actions styles; responsive flex-wrap rows (verified 1280 and 390). tests/test_last_actions.py 4 tests (test_contact still passes). Deployed office from a clean worktree of 6426088 and demo; verified demo page shows the section and prod recent_events() returns the 15 real events.",
+   "meta": {
+    "files": 4,
+    "ins": 131,
+    "del": 3,
+    "author": "Simon"
+   }
+  },
+  {
    "tag": "mz-contact-5cbe32e",
    "built": "2026-12-30 09:34",
    "commit": "5cbe32e Contact: שאלה? כתבו לסיימון — email, WhatsApp or call from every page (+ restore email after Cloudflare obfuscation; demo db-before-web restart)",
@@ -3449,6 +3469,19 @@
    ],
    "name": "SIMON · 2026-12-30 Bank income in the city",
    "notes": "The served 3D Simon app (web/app/src/main.jsx → reviewd-site) now shows Income Agent in the Money place: Bank income this month, Total income this month (Stripe + bank), Bank income section with this month / last month / all time, monthly bars, recent deposits, Income Agent link, command palette deposits and Analytics runway rows. Source ~/Developer/review."
+  },
+  {
+   "tag": "client-gateway-20261230",
+   "built": "2026-12-30 10:15",
+   "commit": "client-gateway M1",
+   "subject": "Client Gateway M1: new-api + Postgres + Redis on k8s, OpenRouter channel, keys, backup",
+   "project": "client-gateway",
+   "url": "https://ubuntu03.tail32418c.ts.net:8451/",
+   "deployed": [
+    "client-gateway"
+   ],
+   "name": "Client Gateway · 2026-12-30 Gateway live on k8s",
+   "notes": "new-api v1.0.0-rc.53 (fork of QuantumNous/new-api) + Postgres 16 + Redis 7 in namespace client-gateway (NodePort 30190, tailnet https://ubuntu03.tail32418c.ts.net:8451). OpenRouter channel with a 15-model shortlist (provisional 20% markup prices until M3), virtual keys fleet-test/admin-test, nightly pg_dump CronJob with host copy, smoke test + bootstrap idempotent. Source ~/Developer/client-gateway."
   }
  ],
  "quips": [
