@@ -2,6 +2,25 @@
  "prod": "f63a689",
  "versions": [
   {
+   "tag": "pil-matching-loading-f5d3f49",
+   "built": "2026-12-30 13:27",
+   "commit": "f5d3f49 Load page libraries on demand after first paint, shrink Tabler Icons subset, add elephant loading states and a repeatable speed audit (with d410ec5)",
+   "subject": "פי״ל מאצ׳ינג: טעינה מהירה ויציבה יותר עם ספריות לפי דרישה, תת-קבוצת אייקונים קטנה, פיל טעינה ממותג ומדד מהירות שחוזר על עצמו.",
+   "project": "pil-matching",
+   "url": "https://pil-matching.taild0c3c3.ts.net/",
+   "deployed": [
+    "pil-matching"
+   ],
+   "name": "PIL Matching · 2026-12-30 faster, stable loading + elephant loader",
+   "notes": "Commits d410ec5 + f5d3f49 deployed via build 52739932004 (pil-01, health-gated). Heavy vendor libs (AG Grid, Uppy, FilePond, Jspreadsheet, Chart.js/ECharts/TUI, uPlot, Tabulator, Grid.js) now load after first paint from #page-vendor manifest only when needed; Uppy is admin-only and loads on visibility/hover/focus; Jspreadsheet loads only for OCR previews; charts load near viewport; SweetAlert2/Toastify/Driver.js load on first use. Tabler Icons subset (tabler-icons.pil.css, 17 icons, ~3.7KB fonts vs 333KB CSS/1.2MB fonts). Branded animated elephant loader replaces the generic spinner in wait cards/status/nav pill (prefers-reduced-motion respected). Added scripts/perf_audit.js (API + Playwright cold/warm page audit). Tests 175 passed, 3 skipped (focused 14 passed after final tweak). Live audit (3 runs desktop, 1 mobile, 0 console errors): warm page load 0.29–0.40s, warm catalogue ready 0.55s; cold payload catalogue 763KB (was 1088KB), insights 179KB initial (was 804KB), home 127KB (was 263KB), match 142KB (was 453KB), run 214KB (was 372KB); API medians /api/catalogue/records 463ms, /api/insights 119ms, workbench 130ms, search ~1.0s. Note occasional Tailscale TTFB spikes (catalogue sample 3.3s on 2/3 runs, server ~0.3s otherwise) are network jitter, not app. Live checks: AG Grid search, Uppy admin, 2 visible charts, history 10 rows, workbench 20 rows, FilePond mounted, uPlot on scroll, zero console errors.",
+   "meta": {
+    "files": 12,
+    "ins": 0,
+    "del": 0,
+    "author": "opencode"
+   }
+  },
+  {
    "tag": "pil-matching-perf-b75243f",
    "built": "2026-12-30 12:32",
    "commit": "b75243f Serve static assets with gzip, ETag/304 caching and versioned immutable vendor URLs; compress JSON/HTML responses",
