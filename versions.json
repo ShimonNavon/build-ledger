@@ -3416,6 +3416,19 @@
    ],
    "name": "SIMON · 2026-12-29 Bank income + total income",
    "notes": "reviewd build_finance now reads the income fact from Income Agent: bank income KPIs (native USD/ILS + converted ILS), monthly bank income series and recent deposits; Finance and CFO pages show Bank income and Total income (Stripe invoices + non-Stripe bank deposits). Source ~/Developer/review."
+  },
+  {
+   "tag": "simon-bank-income-ui-20261230",
+   "built": "2026-12-30 07:51",
+   "commit": "dcfd32f",
+   "subject": "SIMON 3D: bank income from Income Agent in the Money place",
+   "project": "simon",
+   "url": "https://simon.tail32418c.ts.net/#money",
+   "deployed": [
+    "simon"
+   ],
+   "name": "SIMON · 2026-12-30 Bank income in the city",
+   "notes": "The served 3D Simon app (web/app/src/main.jsx → reviewd-site) now shows Income Agent in the Money place: Bank income this month, Total income this month (Stripe + bank), Bank income section with this month / last month / all time, monthly bars, recent deposits, Income Agent link, command palette deposits and Analytics runway rows. Source ~/Developer/review."
   }
  ],
  "quips": [
