@@ -2,6 +2,43 @@
  "prod": "f63a689",
  "versions": [
   {
+   "tag": "pil-matching-smart2-9f7c427",
+   "built": "2026-12-31 09:54",
+   "commit": "9f7c427 Merge feat/facelift (d024ade facelift + d1bd035 production enable + 5e2459b/f01c4b9 Tantivy engine)",
+   "subject": "פי״ל סמארט 2.0: מנוע Tantivy + RapidFuzz, מדיניות התאמה מוצעת ומראה חדש — מזהים יותר שירים בכל הצורות, פי 56 מהיר יותר.",
+   "project": "pil-matching",
+   "url": "https://pil-matching.taild0c3c3.ts.net/",
+   "deployed": [
+    "pil-matching"
+   ],
+   "name": "PIL Smart 2.0 · 2026-12-31 Tantivy engine + facelift",
+   "notes": "Repo pil-org-il/pil-matching main 9f7c427 pushed; build.yml run 52926833906 success on pil-01 (image built, health-gated, rolled out; .last-good 9f7c427). Live verified: /healthz ok db:true, active catalogue c1-0f5812d4 (391,067 rows); /api/search?q=shalom alichem total 178 (was 7) with 157 Hebrew recordings in the full set; /search serves the PIL Smart 2.0 hero (brand 2.0 pill, feature chips, new empty state); container 1.08 GiB / 3 GiB. Engine: app/search_tantivy.py (tantivy 0.27.0 + rapidfuzz 4.0.1) behind PIL_SEARCH_BACKEND=tantivy (compose default), matcher safety rules behind PIL_MATCH_POLICY=proposed (compose default); rollback = set legacy. Benchmarks (live index, 19 queries, 5 rounds): p50 540→9.7 ms (×56), p95 703→24 ms (×29.5), max 1,013→95 ms (×10.7), Tantivy build 15.6 s, RSS 769→1,071 MiB; probes 17/17 with both on; tests 166 passed, 19 skipped. Facelift: brand 2.0 pill, deep-ink gradient search hero with feature chips, restyled example chips, new empty/no-results/facets states, result-card hover, mobile nav row. Both front doors (pil-matching.tail32418c.ts.net and pil-matching.navonsimon.com via cluster proxy + password gate) serve the same pil-01 app.",
+   "meta": {
+    "files": 20,
+    "ins": 2828,
+    "del": 22,
+    "author": "opencode"
+   }
+  },
+  {
+   "tag": "pil-ops-test-e47cfcb",
+   "built": "2026-12-30 13:46",
+   "commit": "e47cfcb + 6f2c818",
+   "subject": "PIL executive overview and IT workspace in private staging",
+   "project": "pil-ceo-portal-nir",
+   "deployed": [
+    "pil-dashboard-test"
+   ],
+   "name": "PIL · Operations preview",
+   "notes": "Private ClusterIP only. Production unchanged. CI, PostgreSQL and both roles tested with Chromium. Resource telemetry and production office feeds pending verification.",
+   "meta": {
+    "files": 27,
+    "ins": 3680,
+    "del": 44,
+    "author": "codex"
+   }
+  },
+  {
    "tag": "pil-matching-search-clip-4e48ee6",
    "built": "2026-12-30 19:10",
    "commit": "4e48ee6 Search: exact titles beat phonetic artist guesses; clip tag only for clip words and clips-only albums",
