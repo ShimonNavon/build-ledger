@@ -2,9 +2,9 @@
  "prod": "f63a689",
  "versions": [
   {
-   "tag": "pil-matching-ui-refresh-ce89012",
-   "built": "2026-12-31 10:32",
-   "commit": "ce89012 UI refresh + 549e7fd dashboard queue search (dashboard, exact report row, queue search)",
+   "tag": "pil-matching-ui-refresh-8bb8120",
+   "built": "2026-12-31 10:40",
+   "commit": "8bb8120 UI refresh CSS fixes + 7f6e03b content-versioned assets + ce89012 UI refresh + 549e7fd dashboard queue search",
    "subject": "PIL Smart 2.0 UI refresh: single-row header, page heads, dashboard redesign with searchable review queue, match hero and table polish.",
    "project": "pil-matching",
    "url": "https://pil-matching.taild0c3c3.ts.net/",
@@ -12,7 +12,7 @@
     "pil-matching"
    ],
    "name": "PIL Smart 2.0 · 2026-12-31 UI refresh + queue search",
-   "notes": "Repo pil-org-il/pil-matching main ce89012 pushed; build.yml run 52931932553 success on pil-01 (image built, health-gated, rolled out; .last-good ce89012). Live verified: /healthz ok db:true, active catalogue c1-0f5812d4 (391,067 rows); /api/search?q=אז מה total 49; all pages 200 with no console errors; queue search on live returns the matching song; mobile overflow 0. Changes: (1) header single row on desktop with glass tools, avatar user chip, icon tour button, skip-link, focus-visible and nav-scroll centering; (2) dashboard redesign: KPI band (rows in catalogue, completed runs, last hit rate, rows to review), dark trend card, recent runs list with hit-rate, expandable review queue with server-side search, tabs and pagination, exact report-row links from the queue (wb_row/focus_row), catalogue state line; (3) page heads + card icons on match/catalogue/insights/history; (4) match page hero upload card, FilePond dropzone with icon, 3-step flow and format chips; (5) catalogue active-catalogue stat boxes, filter grid, history Grid.js column widths and bidi fixes; (6) search result cards, why pill, facet counts, AI answer card; (7) mobile fixes incl. insights overflow. Tests: 171 passed, 19 skipped. Container 1.08 GiB / 3 GiB.",
+   "notes": "Repo pil-org-il/pil-matching main 8bb8120 pushed; build.yml run 52933004959 success on pil-01 (image built, health-gated, rolled out; .last-good 8bb8120). Live verified: /healthz ok db:true, active catalogue c1-0f5812d4 (391,067 rows); all pages 200 no console errors; queue search q=Red Raven -> 1 row; mobile overflow 0; app.css/app.js served with content-hash query URLs (app.css?v=41d7e2e3b190, app.js?v=7b70c6529fd5) so returning browsers bypass the 4h proxy cache. Changes: header single row on desktop with glass tools, avatar user chip, icon tour button, skip-link, focus-visible, nav-scroll centering; dashboard KPI band, dark trend card, recent runs list, expandable review queue with server-side search/tabs/pagination and exact report-row links (wb_row/focus_row); page heads + card icons on match/catalogue/insights/history; match hero upload card, FilePond dropzone, 3-step flow, format chips; catalogue stat boxes + filter grid; history Grid.js widths + bidi fixes; search result cards, why pill, facet counts, AI answer card; mobile fixes incl. insights overflow; soft accent/line tokens and queue gutter specificity fixes. Tests: 171 passed, 19 skipped. Container 1.08 GiB / 3 GiB. Client registry artifact logged (deployment, pil).",
    "meta": {
     "files": 6,
     "ins": 942,
