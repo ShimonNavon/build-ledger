@@ -2,6 +2,24 @@
   "prod": "f63a689",
   "versions": [
     {
+      "tag": "client-gateway-20261231-fork-he",
+      "built": "2026-12-31 20:29",
+      "commit": "ef42361 + fork ShimonNavon/new-api 7386548",
+      "subject": "Client Gateway live console now runs the Hebrew/RTL fork image (Actions -> GHCR) + admin session cache fix",
+      "project": "client-gateway",
+      "url": "https://ubuntu03.tail32418c.ts.net:8451",
+      "deployed": [
+        "client-gateway"
+      ],
+      "name": "Client Gateway · 2026-12-31 — Hebrew/RTL console live",
+      "notes": "Fork branch client-gateway-i18n adds .github/workflows/publish-fork-image.yml (GitHub Actions linux/amd64 -> ghcr.io/shimonnavon/new-api:client-gateway-i18n-7386548, public anonymous pull); deploy/k8s.yaml pins the tag, ./deploy/deploy.sh rolled out fork pod ready, smoke PASS (real chat quota 2, usage log, provider.data_collection=deny), he-IL headless Chrome -> <html lang=\"he\" dir=\"rtl\"> Hebrew labels + he chunk served. Also: bootstrap.py caches one admin session via refresh cookie (ADR-011), CRITICAL_RATE_LIMIT=120 + USER_SESSION_ACTIVE_LIMIT=100, 50 stale sessions revoked; PIL portal 15-min sync + client_keys restored. Rollback = pin previous tag calciumion/new-api:v1.0.0-rc.53. Cosmetic: fork VERSION blank on /api/status.",
+      "changes": {
+        "insertions": 9903,
+        "deletions": 744,
+        "files": 299
+      }
+    },
+    {
       "tag": "marketing-desk-20261231",
       "built": "2026-12-31 18:35",
       "commit": "76edc52 Marketing Desk: daily content ideas agent on OpenClaw (README, AGENTS.md, agent/bin, agent/config, agent/render, deploy/)",
