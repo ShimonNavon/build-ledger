@@ -2,6 +2,25 @@
  "prod": "f63a689",
  "versions": [
   {
+   "tag": "pil-matching-ui-refresh-ce89012",
+   "built": "2026-12-31 10:32",
+   "commit": "ce89012 UI refresh + 549e7fd dashboard queue search (dashboard, exact report row, queue search)",
+   "subject": "PIL Smart 2.0 UI refresh: single-row header, page heads, dashboard redesign with searchable review queue, match hero and table polish.",
+   "project": "pil-matching",
+   "url": "https://pil-matching.taild0c3c3.ts.net/",
+   "deployed": [
+    "pil-matching"
+   ],
+   "name": "PIL Smart 2.0 · 2026-12-31 UI refresh + queue search",
+   "notes": "Repo pil-org-il/pil-matching main ce89012 pushed; build.yml run 52931932553 success on pil-01 (image built, health-gated, rolled out; .last-good ce89012). Live verified: /healthz ok db:true, active catalogue c1-0f5812d4 (391,067 rows); /api/search?q=אז מה total 49; all pages 200 with no console errors; queue search on live returns the matching song; mobile overflow 0. Changes: (1) header single row on desktop with glass tools, avatar user chip, icon tour button, skip-link, focus-visible and nav-scroll centering; (2) dashboard redesign: KPI band (rows in catalogue, completed runs, last hit rate, rows to review), dark trend card, recent runs list with hit-rate, expandable review queue with server-side search, tabs and pagination, exact report-row links from the queue (wb_row/focus_row), catalogue state line; (3) page heads + card icons on match/catalogue/insights/history; (4) match page hero upload card, FilePond dropzone with icon, 3-step flow and format chips; (5) catalogue active-catalogue stat boxes, filter grid, history Grid.js column widths and bidi fixes; (6) search result cards, why pill, facet counts, AI answer card; (7) mobile fixes incl. insights overflow. Tests: 171 passed, 19 skipped. Container 1.08 GiB / 3 GiB.",
+   "meta": {
+    "files": 6,
+    "ins": 942,
+    "del": 215,
+    "author": "opencode + codex"
+   }
+  },
+  {
    "tag": "pil-matching-smart2-9f7c427",
    "built": "2026-12-31 09:54",
    "commit": "9f7c427 Merge feat/facelift (d024ade facelift + d1bd035 production enable + 5e2459b/f01c4b9 Tantivy engine)",
